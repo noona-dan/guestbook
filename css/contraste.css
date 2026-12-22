@@ -1,0 +1,783 @@
+/* ========== CONTRASTE · texto vs fondo (día y noche) ========== */
+
+:root {
+  --on-accent: #ffffff;
+  --ink: #4a1525;
+  --ink-soft: #7a2a45;
+  --night-surface: #1e2438;
+  --night-surface-2: #252c47;
+  --night-line: #3a466e;
+  --night-ink: #f0e6f2;
+  --night-ink-soft: #cfc4e2;
+}
+
+/* ========== DÍA ========== */
+
+.tag.romance {
+  color: #8a2c58;
+}
+.tag.fantasia {
+  color: #1f5f6e;
+}
+.tag.deporte {
+  color: #1f6b30;
+}
+.tag.comedia {
+  color: #6b5200;
+}
+.tag.drama {
+  color: #4a2f8f;
+}
+.tag.accion {
+  color: #7a2020;
+}
+.tag.lgbtq {
+  color: #861f58;
+}
+.tag.tabu {
+  color: #8f1640;
+}
+.tag.recomendado {
+  color: #ffffff;
+}
+.status.pending {
+  color: #8a5200;
+}
+.tag.js {
+  color: #6b5200;
+}
+.tag.oscuro {
+  color: #ffd9e6;
+}
+
+.filter-count,
+.code-prefix,
+.mini-tag,
+.stop-file,
+.chart-location,
+.p-label,
+.share-label,
+.workspace-footer,
+.workspace-footer span {
+  color: var(--pink-deep);
+  opacity: 1;
+}
+
+.footer-barcode {
+  color: var(--pink-deep);
+  opacity: 0.85;
+}
+.footer-nav .sep {
+  color: var(--pink-deep);
+  opacity: 0.7;
+}
+
+.basics-group-label,
+.basics-num,
+.price,
+.chart-footer {
+  background-color: var(--pink-dark);
+  color: #ffffff;
+  opacity: 1;
+}
+
+.stars {
+  color: #b45309;
+  text-shadow: none;
+}
+.card-back .stars,
+.archive-card .stars {
+  color: var(--pink-deep);
+}
+
+.pixel-star,
+.d-bounce {
+  color: var(--pink-dark);
+}
+
+.card-btn.spotify {
+  background: #14833b;
+  color: #ffffff !important;
+}
+.card-btn.youtube {
+  background: #c40000;
+  color: #ffffff !important;
+}
+
+.btn-download {
+  background: #2e7d32;
+  color: #ffffff;
+}
+.btn-small {
+  background: #555555;
+  color: #ffffff;
+  opacity: 1;
+}
+
+/* ========== NOCHE · reglas generales ========== */
+
+[data-theme="night"]
+  :is(
+    .badge-goodreads,
+    .photo-id-tag,
+    .photo-overlay,
+    .now-playing,
+    .now-playing-icon,
+    .now-playing-text,
+    .bolt,
+    .nav-item.active,
+    .handwritten-note,
+    .element-tag,
+    .washi-tape-header,
+    .cal-nav,
+    .day-ribbon,
+    .btn-opina-modal,
+    .view-btn,
+    .shrine-eyebrow,
+    .hint-icon,
+    .tag-hint,
+    .btn-back-top,
+    .cluster-text,
+    .vinyl-text,
+    .basics-group-label,
+    .basics-num,
+    .btn-basics,
+    .chart-footer,
+    .chart-title,
+    .win-title,
+    .win-count,
+    .price,
+    .card-go-btn,
+    .btn-action,
+    .live-label,
+    .code-lang
+  ) {
+  color: var(--on-accent) !important;
+  text-shadow: none;
+  opacity: 1;
+}
+
+[data-theme="night"] .tagline,
+[data-theme="night"] .badge,
+[data-theme="night"] .counter-icon,
+[data-theme="night"] .filter-count,
+[data-theme="night"] .basics-chip,
+[data-theme="night"] .stat-icon {
+  color: #ecead5 !important;
+}
+
+[data-theme="night"] .win-title,
+[data-theme="night"] .win-count {
+  color: var(--on-accent) !important;
+}
+
+[data-theme="night"] .catalog h2,
+[data-theme="night"] .rec-title,
+[data-theme="night"] .product-card h3 {
+  color: #b7bad4;
+}
+[data-theme="night"] .catalog h2 {
+  color: var(--on-accent);
+  text-shadow: none;
+}
+
+[data-theme="night"] .footer-barcode {
+  color: #9699cb;
+  opacity: 1;
+}
+[data-theme="night"] .footer-nav .sep {
+  color: #9699cb;
+  opacity: 1;
+}
+[data-theme="night"] .sitemap-link {
+  color: #dddbcb;
+}
+[data-theme="night"] .sitemap-link:hover {
+  color: var(--on-accent);
+}
+[data-theme="night"] .share-label {
+  color: #afb3e5;
+}
+
+[data-theme="night"] .tag {
+  border-color: rgba(243, 241, 218, 0.25);
+}
+[data-theme="night"] .tag.romance {
+  background: #21296a;
+  color: #cacabf;
+}
+[data-theme="night"] .tag.fantasia {
+  background: #272f73;
+  color: #dddccc;
+}
+[data-theme="night"] .tag.drama {
+  background: #202869;
+  color: #c4c4bb;
+}
+[data-theme="night"] .tag.accion {
+  background: #1d2462;
+  color: #c8c8be;
+}
+[data-theme="night"] .tag.deporte {
+  background: #262f72;
+  color: #dfdecd;
+}
+[data-theme="night"] .tag.comedia {
+  background: #2c357b;
+  color: #e5e3d1;
+}
+[data-theme="night"] .tag.oscuro {
+  background: #0b1036;
+  color: #deddcd;
+}
+[data-theme="night"] .tag.lgbtq {
+  background: #202869;
+  color: #cfcec2;
+}
+[data-theme="night"] .tag.tabu {
+  background: #1c235f;
+  color: #c7c7bd;
+}
+[data-theme="night"] .tag.recomendado {
+  background: #d7d7c8;
+  color: var(--on-accent);
+}
+[data-theme="night"] .tag.js {
+  background: #2c357b;
+  color: #e5e3d1;
+}
+[data-theme="night"] .status.pending {
+  background: #2c357b;
+  color: #e5e3d1;
+}
+[data-theme="night"] .tag.deporte,
+[data-theme="night"] .tag.comedia,
+[data-theme="night"] .tag.fantasia {
+  opacity: 1;
+}
+
+[data-theme="night"] .stars {
+  color: #d9d8c9;
+  text-shadow: none;
+}
+[data-theme="night"] .archive-card .stars,
+[data-theme="night"] .card-back .stars {
+  color: #d9d8c9;
+}
+[data-theme="night"] .pixel-star {
+  color: #8c8ec1;
+}
+[data-theme="night"] .d-bounce {
+  color: #b7bad4;
+}
+
+[data-theme="night"] time {
+  color: #dbdaca;
+}
+[data-theme="night"] .stop-file {
+  color: #aaaee0;
+}
+[data-theme="night"] .stop-link.soon {
+  opacity: 0.75;
+}
+[data-theme="night"] .chart-location {
+  color: #c1c1bd;
+}
+
+/* ========== NOCHE · superficies pastel que se vuelven oscuras ========== */
+[data-theme="night"] .chart-dob,
+[data-theme="night"] .chart-card,
+[data-theme="night"] .chart-extra {
+  background: rgba(12, 17, 57, 0.96) !important;
+  border-color: #ccccc1;
+}
+[data-theme="night"] .chart-dob {
+  color: #dfdecd !important;
+}
+[data-theme="night"] .chart-icon {
+  color: #dddbcb !important;
+  text-shadow: none;
+}
+[data-theme="night"] .chart-placement {
+  color: #dbdaca !important;
+}
+[data-theme="night"] .chart-sign {
+  color: #cacabf !important;
+}
+[data-theme="night"] .chart-blurb {
+  color: #e5e3d1 !important;
+  opacity: 1;
+}
+[data-theme="night"] .chart-moon-icon {
+  color: #ecead5 !important;
+}
+[data-theme="night"] .extra-label {
+  color: #dbdaca !important;
+}
+[data-theme="night"] .extra-val {
+  color: #dfdecd !important;
+}
+[data-theme="night"] .extra-icon {
+  color: #ecead5 !important;
+}
+[data-theme="night"] .chart-footer {
+  background: transparent;
+  color: #ccccc1 !important;
+  opacity: 1;
+}
+[data-theme="night"] .chart-title {
+  color: #ccccc1 !important;
+  text-shadow: none;
+}
+[data-theme="night"] .element-tag {
+  background: #ccccc1;
+}
+[data-theme="night"] .ext-chip {
+  background: #ccccc1;
+  color: var(--on-accent) !important;
+}
+[data-theme="night"] .stamp-name,
+[data-theme="night"] .collection-counter {
+  background: #101541 !important;
+  color: #dfdecd !important;
+}
+[data-theme="night"] .collection-counter b {
+  color: #dddbcb !important;
+}
+[data-theme="night"] .counter-icon {
+  color: #dfdecd !important;
+}
+[data-theme="night"] .chart-icon,
+[data-theme="night"] .chart-sign,
+[data-theme="night"] .chart-placement {
+  background: transparent;
+}
+
+[data-theme="night"] .page [class*="bar"] > span,
+[data-theme="night"] .page [class*="skill"] span {
+  text-shadow: none;
+}
+[data-theme="night"] .postit-yellow {
+  background: #2a3277;
+}
+[data-theme="night"] .postit-green {
+  background: #283075;
+}
+[data-theme="night"] .postit-pink {
+  background: #232b6d;
+}
+[data-theme="night"] .postit-blue {
+  background: #232b6d;
+}
+[data-theme="night"] .postit-peach {
+  background: #283176;
+}
+[data-theme="night"] .postit-title {
+  color: #dfdecd !important;
+}
+[data-theme="night"] .postit-content p,
+[data-theme="night"] .postit-content span,
+[data-theme="night"] .postit-content {
+  color: #ecead5 !important;
+}
+[data-theme="night"] .p-label {
+  color: #dbdaca !important;
+  opacity: 1;
+}
+[data-theme="night"] .gratitude-box {
+  background: #181f56 !important;
+  background-image: none !important;
+}
+[data-theme="night"] .gratitude-title {
+  color: #dfdecd !important;
+}
+[data-theme="night"] .gratitude-list,
+[data-theme="night"] .gratitude-list li {
+  color: #ecead5 !important;
+}
+[data-theme="night"] .cal-nav,
+[data-theme="night"] .day-ribbon {
+  background: #ccccc1;
+}
+[data-theme="night"] .btn-opina-modal {
+  background: linear-gradient(135deg, #ccccc1, #dcdbcb);
+}
+[data-theme="night"] .day-stamp.stamp-good {
+  color: #deddcc;
+  border-color: #deddcc;
+}
+[data-theme="night"] .day-stamp.stamp-regular {
+  color: #c2c2ba;
+  border-color: #c2c2ba;
+}
+[data-theme="night"] .day-stamp.stamp-bad {
+  color: #b0b4e6;
+  border-color: #b0b4e6;
+}
+[data-theme="night"] .day-stamp {
+  mix-blend-mode: normal;
+}
+[data-theme="night"] .stamp-star,
+[data-theme="night"] .stamp-code,
+[data-theme="night"] .stamp-waves {
+  opacity: 1;
+}
+[data-theme="night"] {
+  --card-bg-back: #181f56;
+  --text-back-dark: #ecead5;
+  --text-back-note: #e5e3d1;
+}
+[data-theme="night"] .card .label,
+[data-theme="night"] .card .label b {
+  color: #ecead5 !important;
+}
+[data-theme="night"] .card .back .label {
+  color: #dbdaca !important;
+}
+[data-theme="night"] .card .back .label b {
+  color: #dfdecd !important;
+}
+[data-theme="night"] .album-note {
+  background: #1f2666;
+  color: #ecead5 !important;
+}
+[data-theme="night"] .tracklist {
+  background: #1f2666;
+  border-color: #37408c;
+}
+[data-theme="night"] .track-time {
+  color: #dbdaca;
+  opacity: 1;
+}
+[data-theme="night"] .toggle-tracks-btn {
+  background: #ccccc1 !important;
+  color: var(--on-accent) !important;
+}
+[data-theme="night"] .card-btn.spotify {
+  background: #b7b9d5 !important;
+  color: var(--on-accent) !important;
+}
+[data-theme="night"] .card-btn.youtube {
+  background: #a5a8db !important;
+  color: var(--on-accent) !important;
+}
+[data-theme="night"] pre,
+[data-theme="night"] .code-block {
+  background: #0a0e33;
+}
+[data-theme="night"] pre code,
+[data-theme="night"] .code-block code,
+[data-theme="night"] code {
+  color: #e7e5d2;
+}
+[data-theme="night"] pre code {
+  color: #ecead5;
+}
+[data-theme="night"] .basics-tip,
+[data-theme="night"] .basics-tip * {
+  background-color: transparent;
+  color: #ecead5 !important;
+}
+[data-theme="night"] .basics-tip {
+  background: #2a3277;
+  border-color: #ccccc1;
+}
+[data-theme="night"] .d-content {
+  background: #232b6d;
+  color: #ecead5;
+}
+[data-theme="night"] .fortune-result {
+  background: #232b6d;
+  color: #ecead5;
+}
+[data-theme="night"] .mp-toggle {
+  background: #232b6d;
+  color: #b7bad4;
+}
+[data-theme="night"] .code-example-box {
+  color: #c9c8be;
+  background: #0a0e33;
+}
+[data-theme="night"] .btn-small {
+  background: #37408c;
+  color: #ecead5;
+}
+[data-theme="night"] .sc-tag,
+[data-theme="night"] .sc-tag i {
+  background: #181f56;
+  color: #dbdaca !important;
+}
+[data-theme="night"] .page h4 {
+  color: #dbdaca;
+}
+[data-theme="night"] .btn-download {
+  background: #b7b9d5;
+  color: var(--on-accent);
+}
+[data-theme="night"] .screen-artist {
+  color: #414a9a;
+}
+[data-theme="night"] .chrome-btn {
+  color: #ecead5;
+  opacity: 1;
+}
+[data-theme="night"] .filters button.active,
+[data-theme="night"] .filters button:hover,
+[data-theme="night"] .tab-btn.active {
+  color: #ecead5;
+}
+[data-theme="night"] .menu-btn {
+  color: #b7bad4;
+}
+
+[data-theme="night"] .rec-title {
+  color: #b7bad4;
+  background: transparent;
+}
+
+/* ========== NOCHE · casos por página (body[data-page="..."]) ========== */
+[data-theme="night"]
+  :is(
+    [data-page="blogs"],
+    [data-page="galeria"],
+    [data-page="recomendaciones"],
+    [data-page="redes"]
+  )
+  .tagline,
+[data-theme="night"] [data-page="blogs"] .badge,
+[data-theme="night"] [data-page="now"] .stat-icon,
+[data-theme="night"] [data-page="archivo"] .filters button.active,
+[data-theme="night"] [data-page="archivo"] .filters button:hover,
+[data-theme="night"] [data-page="recomendaciones"] .filters button.active,
+[data-theme="night"] [data-page="recomendaciones"] .filters button:hover,
+[data-theme="night"] [data-page="todo"] .tab-btn.active,
+[data-theme="night"] [data-page="aboutme"] .skill-dot,
+[data-theme="night"] [data-page="aboutme"] [class*="bar"] span,
+[data-theme="night"] [data-page="aboutme"] [class*="fill"] span,
+[data-theme="night"] [data-page="aboutme"] [class*="level"] span,
+[data-theme="night"] [data-page="galeria"] .filter-btn.active .filter-count,
+[data-theme="night"] [data-page="recomendaciones"] i {
+  color: var(--on-accent) !important;
+  text-shadow: none;
+  opacity: 1;
+}
+
+[data-theme="night"] span.stamp-name,
+[data-theme="night"] span.ext-chip {
+  background: #101541 !important;
+  color: #dfdecd !important;
+  border: 1px solid #ccccc1;
+}
+
+[data-theme="night"] [data-page="redes"] h4 {
+  color: #363f8a;
+}
+[data-theme="night"] [data-page="redes"] i {
+  color: #363f8a;
+}
+[data-theme="night"] [data-page="requests"] .tagline,
+[data-theme="night"] [data-page="guest"] .tagline {
+  color: #e5e3d1;
+}
+[data-theme="night"] [data-page="guest"] .screen-artist {
+  color: #414a9a;
+}
+[data-theme="night"] time {
+  color: #dbdaca;
+}
+
+[data-theme="night"] [data-page="galeria"] .filter-count {
+  color: #ecead5 !important;
+}
+[data-theme="night"] [data-page="aboutme"] .badge,
+[data-theme="night"] [data-page="aboutme"] .bt span {
+  color: var(--on-accent) !important;
+}
+
+[data-theme="day"] .demo-btn,
+[data-theme="day"] .now-hero h3,
+:root:not([data-theme="night"]) .demo-btn {
+  background: var(--pink-dark);
+  color: #f3f1da;
+}
+:root:not([data-theme="night"]) .menu-btn,
+:root:not([data-theme="night"]) .header-tag,
+:root:not([data-theme="night"]) .tab-btn:not(.active) {
+  color: #545db3;
+}
+:root:not([data-theme="night"]) .stop-link.soon {
+  opacity: 0.75;
+}
+:root:not([data-theme="night"]) .tag {
+  opacity: 1;
+}
+:root:not([data-theme="night"]) .tag.css {
+  color: var(--pink-deep);
+}
+:root:not([data-theme="night"]) .mp-toggle {
+  color: var(--pink-deep);
+}
+:root:not([data-theme="night"]) .rank-note,
+:root:not([data-theme="night"]) .rank-note-top {
+  color: var(--pink-deep);
+  opacity: 1;
+}
+:root:not([data-theme="night"]) .cal-hint,
+:root:not([data-theme="night"]) .nav-item,
+:root:not([data-theme="night"]) .chart-footer,
+:root:not([data-theme="night"]) .win-count {
+  opacity: 1;
+}
+:root:not([data-theme="night"]) .cal-hint {
+  color: var(--pink-deep);
+}
+:root:not([data-theme="night"]) time {
+  color: #4b55a9;
+}
+:root:not([data-theme="night"]) .badge-goodreads {
+  background-color: var(--pink-dark);
+}
+:root:not([data-theme="night"]) [data-page="aboutme"] [class*="bar"] span,
+:root:not([data-theme="night"]) [data-page="aboutme"] [class*="fill"] span {
+  color: #0d113a;
+}
+:root:not([data-theme="night"]) [data-page="sitemap"] p {
+  color: var(--pink-deep);
+  opacity: 1;
+}
+:root:not([data-theme="night"]) .code-example-box {
+  color: #3f4897;
+}
+:root:not([data-theme="night"]) .chrome-btn {
+  opacity: 1;
+  color: #242c6f;
+}
+:root:not([data-theme="night"]) .screen-artist {
+  color: #414a9a;
+}
+:root:not([data-theme="night"]) .price {
+  opacity: 1;
+}
+:root:not([data-theme="night"]) .basics-group-label {
+  background-color: var(--pink-dark);
+}
+
+[data-theme="night"] .product-card h3 {
+  background: linear-gradient(transparent 62%, rgba(204, 204, 193, 0.3) 62%);
+}
+[data-theme="night"] .hero-rank .rank-kicker,
+[data-theme="night"] .rank-podium .p1 {
+  color: var(--on-accent) !important;
+}
+.hero-quotes .quotes-hint {
+  opacity: 1 !important;
+}
+.hero-quotes .tagline,
+.hero-quotes h1 {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+}
+
+.page-hero .rank-note-top {
+  color: #ffe0ec;
+  opacity: 1;
+}
+:root:not([data-theme="night"]) .basics-group-label {
+  color: #f3f1da !important;
+}
+:root:not([data-theme="night"]) [data-page="aboutme"] [class*="bar"] span,
+:root:not([data-theme="night"]) [data-page="aboutme"] [class*="fill"] span {
+  color: #f3f1da;
+  text-shadow: 0 1px 2px rgba(10, 14, 51, 0.65);
+}
+
+/* ========== NOCHE · elementos que en el día son amarillos ========== */
+:root[data-theme="night"] {
+  --gold-bg: #1e2665;
+  --gold-bg-2: #2a3277;
+  --gold-ink: #eeecd7;
+  --gold-line: #ccccc1;
+  --gold-glow: 0 0 12px rgba(204, 204, 193, 0.28);
+}
+[data-theme="night"]
+  :is(
+    .guest-send,
+    .comment-send,
+    .btn-back-top,
+    .shrine-eyebrow,
+    .tag-hint,
+    .btn-request.btn-basics,
+    .map-badge-new,
+    .map-chip-new,
+    .filter-count,
+    .btn.view-btn,
+    .toggle-tracks-btn,
+    .now-label,
+    .blog-kind,
+    .top-no,
+    .stat-head,
+    .cluster-text,
+    .rank-no1,
+    .cal-nav,
+    .day-ribbon,
+    .entry-title,
+    .btn-opina-modal,
+    .element-tag,
+    .badge,
+    .handwritten-note,
+    .washi-tape-header,
+    .basics-group-label,
+    .tarot-group summary
+  ) {
+  background: linear-gradient(
+    135deg,
+    var(--gold-bg-2),
+    var(--gold-bg)
+  ) !important;
+  color: var(--gold-ink) !important;
+  border-color: var(--gold-line) !important;
+  box-shadow:
+    var(--gold-glow),
+    2px 2px 0 #0a0e33 !important;
+  text-shadow: none !important;
+}
+[data-theme="night"]
+  :is(
+    .guest-send,
+    .comment-send,
+    .btn-request.btn-basics,
+    .btn.view-btn,
+    .btn-opina-modal
+  ):hover {
+  color: #f3f1da !important;
+  box-shadow:
+    0 0 20px rgba(204, 204, 193, 0.5),
+    2px 2px 0 #0a0e33 !important;
+}
+[data-theme="night"] :is(.grommet, .pin, .photo-scan-bar) {
+  background: #979acc !important;
+  border-color: #4b55a9 !important;
+  box-shadow: 0 0 6px rgba(204, 204, 193, 0.35) !important;
+}
+[data-theme="night"] .bar-fill.med {
+  background: #a5a8da !important;
+  box-shadow: 0 0 8px rgba(204, 204, 193, 0.4);
+}
+[data-theme="night"] .pod-step.p1,
+[data-theme="night"] .pod-step:first-child {
+  filter: saturate(0.7) brightness(0.85);
+}
+[data-theme="night"] .bt > span {
+  background: var(--gold-bg-2) !important;
+  color: var(--gold-ink) !important;
+  border-color: var(--gold-line) !important;
+}
+[data-theme="night"] .cork-board,
+[data-theme="night"] #wall {
+  filter: brightness(0.62) saturate(0.85);
+}
+[data-theme="night"] :is(.status.pending, .tag.js, .tag.comedia) {
+  background: var(--gold-bg-2) !important;
+  color: var(--gold-ink) !important;
+  border-color: var(--gold-line) !important;
+  box-shadow: var(--gold-glow) !important;
+}

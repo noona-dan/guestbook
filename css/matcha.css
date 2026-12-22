@@ -1,0 +1,771 @@
+/* ========== MATCHA · tercer tema (verde té) ========== */
+
+:root[data-theme="matcha"] {
+  color-scheme: light;
+  --pink-main: #5e8c3a;
+  --pink-dark: #3d6b25;
+  --pink-deep: #2a4a1a;
+  --pink-soft: #cfe3b4;
+  --pink-light: #eaf4d9;
+  --cream-bg: #fafdf3;
+  --yellow-accent: #f5e6a3;
+  --mint-accent: #b9dcc0;
+  --text: #1f3016;
+  --white: #ffffff;
+}
+
+[data-theme="matcha"] body {
+  background-color: #8fb868;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='%23eaf4d9' fill-opacity='.6'%3E%3Cpath d='M30 18l4 12 12 4-12 4-4 12-4-12-12-4 12-4z'/%3E%3Cpath d='M104 84l3 9 9 3-9 3-3 9-3-9-9-3 9-3z'/%3E%3Cpath d='M112 14h6v6h-6zM22 100h6v6h-6z'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(165deg, #a9cb86 0%, #8fb868 45%, #78a554 100%);
+}
+
+[data-theme="matcha"] .page {
+  background: var(--cream-bg);
+  border-color: var(--pink-dark);
+  box-shadow:
+    8px 8px 0 var(--pink-soft),
+    14px 14px 0 var(--pink-main);
+}
+
+[data-theme="matcha"] ::selection {
+  color: #fff;
+  background: var(--pink-dark);
+}
+
+/* cargador */
+[data-theme="matcha"] .nanni-loader {
+  background: var(--cream-bg);
+}
+
+/* ========== MATCHA · colores fijos convertidos (generado) ========== ========== */
+/* Rosas escritos a mano en otros CSS, pasados a verde. Para un color nuevo, usa var(--pink-*) y no hará falta tocar esto. */
+
+/* ----- aboutme.css ----- */
+[data-theme="matcha"] .archive-win::before {
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.5) 42%,
+    rgba(255, 224, 130, 0.4) 50%,
+    rgba(140, 201, 110, 0.4) 58%,
+    transparent 75%
+  );
+}
+
+[data-theme="matcha"] .about-archive-container .about-langbar .rec-lang-note {
+  color: #2b3e21 !important;
+  -webkit-text-fill-color: #2b3e21;
+  background: #fbfdfa;
+}
+
+/* ----- archivo.css ----- */
+[data-theme="matcha"] .archive-card.featured::after {
+  box-shadow: 2px 2px 0px rgba(59, 100, 38, 0.3);
+}
+
+[data-theme="matcha"] .archive-card.featured .menu-cover-wrapper::after,
+[data-theme="matcha"] .menu-card.featured .menu-cover-wrapper::after {
+  background: linear-gradient(
+    180deg,
+    rgba(99, 171, 63, 0.15),
+    rgba(56, 90, 39, 0.45)
+  );
+}
+
+[data-theme="matcha"] .overlay {
+  background-color: rgba(67, 87, 56, 0.45);
+}
+
+[data-theme="matcha"] .btn-todo-vertical {
+  background: linear-gradient(180deg, #a1db83 0%, #67b042 55%, #568f39 100%);
+  border: 3px solid #fbfdfa;
+  box-shadow:
+    4px 4px 0 #3b6426,
+    0 0 18px rgba(103, 176, 66, 0.55);
+}
+
+[data-theme="matcha"] .todo-label {
+  color: #fbfdfa;
+  text-shadow: 1px 1px 0 #3b6426;
+}
+
+[data-theme="matcha"] .todo-count {
+  border: 2px solid #fbfdfa;
+  box-shadow: 2px 2px 0 #3b6426;
+}
+
+[data-theme="matcha"] .btn-todo-vertical:hover {
+  background: linear-gradient(180deg, #c3e8b1 0%, #71bf4a 55%, #60a040 100%);
+  box-shadow:
+    6px 6px 0 #3b6426,
+    0 0 26px rgba(149, 215, 116, 0.8);
+}
+
+/* ----- banner-plus.css ----- */
+[data-theme="matcha"]
+  :is(.guest-hero, .requests-hero, .tutorials-hero, .map-hero)
+  h1,
+[data-theme="matcha"] h1.todo-title,
+[data-theme="matcha"] .archive-banner h1 {
+  text-shadow:
+    3px 3px 0 var(--pink-soft),
+    6px 6px 0 rgba(140, 201, 110, 0.35) !important;
+}
+
+[data-theme="matcha"] .shrine-intro .shrine-title,
+[data-theme="matcha"] .wall-header .wall-title {
+  text-shadow:
+    3px 3px 0 var(--pink-soft),
+    6px 6px 0 rgba(140, 201, 110, 0.35);
+}
+
+/* ----- blogs.css ----- */
+[data-theme="matcha"] #blogSearch:focus {
+  box-shadow: 0 4px 15px rgba(96, 160, 64, 0.12);
+}
+
+[data-theme="matcha"] .promo-card,
+[data-theme="matcha"] .promo-card-short {
+  box-shadow: 0 4px 15px rgba(96, 160, 64, 0.05);
+}
+
+[data-theme="matcha"] .promo-card:hover {
+  box-shadow: 0 12px 28px rgba(96, 160, 64, 0.18);
+}
+
+[data-theme="matcha"] .promo-card-short {
+  background: #f5faf3;
+}
+
+[data-theme="matcha"] blockquote.pull-quote {
+  background: #fafdf9;
+}
+
+[data-theme="matcha"] .back-btn:hover {
+  box-shadow: 0 6px 18px rgba(96, 160, 64, 0.25);
+}
+
+[data-theme="matcha"] .promo-card-short {
+  background: repeating-linear-gradient(
+    180deg,
+    #fffdf7 0 26px,
+    #e1eedb 26px 27px
+  );
+}
+
+[data-theme="matcha"] .promo-card-short:hover {
+  background: repeating-linear-gradient(
+    180deg,
+    #fffdf7 0 26px,
+    #e1eedb 26px 27px
+  );
+}
+
+[data-theme="matcha"] .short-polaroid {
+  border: 1px solid #dde6d8;
+  box-shadow:
+    3px 4px 0 rgba(96, 160, 64, 0.16),
+    0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* ----- buscar.css ----- */
+[data-theme="matcha"] .sr-box input:focus {
+  box-shadow:
+    4px 4px 0 var(--pink-main),
+    0 0 0 4px rgba(140, 201, 110, 0.25);
+}
+
+/* ----- clase.css ----- */
+[data-theme="matcha"] .workspace-card {
+  box-shadow: 0 10px 30px rgba(188, 209, 178, 0.25);
+}
+
+[data-theme="matcha"] .tab-btn:hover {
+  background-color: #f9fdf7;
+}
+
+[data-theme="matcha"] .tab-btn.active {
+  box-shadow: 0 -2px 5px rgba(188, 209, 178, 0.1);
+}
+
+[data-theme="matcha"] .lessons-bg {
+  background: linear-gradient(90deg, var(--pink-main), #d2eec4);
+}
+
+[data-theme="matcha"] .notebook-board {
+  border: 1px solid rgba(189, 230, 168, 0.15);
+}
+
+[data-theme="matcha"] .code-example-box {
+  color: #759a63;
+}
+
+/* ----- contraste.css ----- */
+[data-theme="matcha"] .page-hero .rank-note-top {
+  color: #edf8e7;
+}
+
+/* ----- diario.css ----- */
+[data-theme="matcha"] .diario-page {
+  box-shadow:
+    8px 8px 0px var(--pink-soft),
+    14px 14px 0px var(--pink-main),
+    0 0 25px rgba(140, 201, 110, 0.15);
+}
+
+[data-theme="matcha"] .diario-title {
+  text-shadow:
+    3px 3px 0px var(--pink-soft),
+    5px 5px 0px rgba(59, 100, 38, 0.15);
+}
+
+[data-theme="matcha"] .diario-calendar {
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.6) 0%,
+    rgba(212, 234, 201, 0.3) 100%
+  );
+}
+
+[data-theme="matcha"] .polaroid {
+  box-shadow:
+    6px 8px 0px var(--pink-soft),
+    10px 12px 0px rgba(59, 100, 38, 0.15);
+}
+
+[data-theme="matcha"] .polaroid::before {
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.4) 40%,
+    rgba(255, 224, 130, 0.3) 50%,
+    rgba(140, 201, 110, 0.3) 60%,
+    transparent 80%
+  );
+}
+
+[data-theme="matcha"] .notebook-page {
+  background-image: linear-gradient(
+    rgba(212, 234, 201, 0.3) 1px,
+    transparent 1px
+  );
+  box-shadow: inset 0 0 15px rgba(212, 234, 201, 0.15);
+}
+
+[data-theme="matcha"] .gratitude-box {
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.7) 0%,
+    rgba(212, 234, 201, 0.4) 100%
+  );
+}
+
+[data-theme="matcha"] .postit {
+  box-shadow: 4px 5px 0px rgba(59, 100, 38, 0.2);
+}
+
+[data-theme="matcha"] .btn-opina-modal:hover {
+  box-shadow:
+    4px 9px 0px var(--pink-deep),
+    0 0 22px rgba(140, 201, 110, 0.7);
+}
+
+[data-theme="matcha"] .cbox-modal-overlay {
+  background: radial-gradient(
+    circle at center,
+    rgba(59, 100, 38, 0.35) 0%,
+    rgba(43, 62, 33, 0.7) 100%
+  );
+}
+
+[data-theme="matcha"] .cbox-modal-content {
+  box-shadow:
+    10px 10px 0px var(--pink-main),
+    18px 18px 0px rgba(59, 100, 38, 0.25),
+    0 0 40px rgba(149, 215, 116, 0.4);
+}
+
+[data-theme="matcha"] .cbox-scroll-area {
+  box-shadow: inset 0 3px 10px rgba(212, 234, 201, 0.25);
+}
+
+[data-theme="matcha"] .cbox-shoutbox-frame {
+  box-shadow:
+    4px 4px 0px var(--pink-soft),
+    inset 0 0 15px rgba(140, 201, 110, 0.15);
+}
+
+[data-theme="matcha"] .cbox-tip {
+  color: #8cb876;
+}
+
+[data-theme="matcha"] .diario-header::before {
+  background: radial-gradient(
+      circle at 18% 30%,
+      rgba(140, 201, 110, 0.15) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 82% 70%,
+      rgba(140, 201, 110, 0.1) 0%,
+      transparent 38%
+    );
+}
+
+/* ----- frases.css ----- */
+[data-theme="matcha"] .quotes-hero::before {
+  background: radial-gradient(
+      circle at 15% 25%,
+      rgba(140, 201, 110, 0.15) 0%,
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 85% 70%,
+      rgba(140, 201, 110, 0.1) 0%,
+      transparent 38%
+    );
+}
+
+/* ----- galeria.css ----- */
+[data-theme="matcha"] .filter-bar {
+  box-shadow: 0 4px 0 rgba(140, 201, 110, 0.25);
+}
+
+[data-theme="matcha"] .product-card::before {
+  border: 1px solid rgba(59, 100, 38, 0.18);
+}
+
+[data-theme="matcha"] .product-card:nth-child(even)::before {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(212, 234, 201, 0.95) 0 7px,
+    rgba(243, 250, 239, 0.95) 7px 14px
+  );
+}
+
+[data-theme="matcha"] .img-wrap::after {
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.4) 40%,
+    rgba(255, 224, 130, 0.4) 50%,
+    rgba(140, 201, 110, 0.4) 60%,
+    transparent 80%
+  );
+}
+
+[data-theme="matcha"] .lightbox-overlay {
+  background: rgba(43, 62, 33, 0.82);
+}
+
+/* ----- guest.css ----- */
+[data-theme="matcha"] .guest-card::before {
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.4) 40%,
+    rgba(255, 224, 130, 0.4) 50%,
+    rgba(140, 201, 110, 0.4) 60%,
+    transparent 80%
+  );
+}
+
+[data-theme="matcha"] .guest-popup {
+  background: rgba(59, 100, 38, 0.45);
+}
+
+/* ----- heroes.css ----- */
+[data-theme="matcha"] .hero-quotes h1 {
+  text-shadow:
+    0 3px 0 rgba(96, 160, 64, 0.9),
+    0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="matcha"] .hq-count {
+  color: #2e4920;
+}
+
+[data-theme="matcha"] .hero-quotes .btn-card {
+  color: #2e4920;
+}
+
+[data-theme="matcha"] .quote-board {
+  background: radial-gradient(
+      circle at 12% 8%,
+      rgba(140, 201, 110, 0.16),
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 90% 92%,
+      rgba(255, 224, 130, 0.3),
+      transparent 40%
+    ),
+    linear-gradient(180deg, var(--pink-light), #fafdf9);
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.8),
+    0 10px 30px rgba(86, 143, 57, 0.1);
+}
+
+[data-theme="matcha"] .hero-rank .rank-note-top {
+  color: #edf8e7;
+}
+
+[data-theme="matcha"] .hero-diary .diary-paper {
+  background-image: linear-gradient(
+      90deg,
+      transparent 44px,
+      #c3dfb5 44px,
+      #c3dfb5 46px,
+      transparent 46px
+    ),
+    repeating-linear-gradient(180deg, transparent 0 27px, #b9d8ee 27px 28px);
+  color: #2b3e21;
+}
+
+[data-theme="matcha"] .hero-diary .diary-paper::before,
+[data-theme="matcha"] .hero-diary .diary-paper::after {
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(140, 201, 110, 0.85) 0 8px,
+    rgba(255, 255, 255, 0.85) 8px 16px
+  );
+}
+
+[data-theme="matcha"] .hero-diary .diario-title {
+  color: #3e6629;
+  text-shadow: 2px 2px 0 #e4f5db;
+}
+
+[data-theme="matcha"] .hero-diary .diario-subtitle {
+  color: #2b3e21;
+}
+
+[data-theme="matcha"] .hero-diary .diary-stamp {
+  border: 2px solid #4c8131;
+  color: #4c8131;
+}
+
+[data-theme="matcha"] .hero-now .now-updated {
+  color: #2e4920;
+}
+
+[data-theme="matcha"] .quote-note:not(.qs-neon) .q-from,
+[data-theme="matcha"] .quote-note:not(.qs-neon) .q-from-label {
+  color: #3e6629 !important;
+}
+
+[data-theme="matcha"] .hero-rank .rank-no1 {
+  color: #2b3e21;
+}
+
+[data-theme="matcha"] .hero-now .now-chips span {
+  border: 1.5px solid #c6e9b4;
+  color: #edf8e7;
+}
+
+[data-theme="matcha"] .hero-now .now-chips span::before {
+  background: #c6e9b4;
+}
+
+/* ----- juego.css ----- */
+[data-theme="matcha"] .terminal-container {
+  box-shadow:
+    0 0 20px rgba(158, 218, 128, 0.2),
+    inset 0 0 15px rgba(158, 218, 128, 0.1);
+}
+
+[data-theme="matcha"] .ascii-pet-space {
+  border: 1px solid rgba(212, 239, 199, 0.3);
+}
+
+[data-theme="matcha"] .bar-fill {
+  background: linear-gradient(90deg, var(--pink-main), #c3e8b1);
+}
+
+[data-theme="matcha"] .terminal-output {
+  border-bottom: 1px solid rgba(212, 239, 199, 0.1);
+}
+
+[data-theme="matcha"] .terminal-input {
+  background: #bce2a95e;
+}
+
+[data-theme="matcha"] .hint-cmd {
+  color: #9eda80;
+}
+
+/* ----- musica.css ----- */
+[data-theme="matcha"] .front::before {
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.4) 40%,
+    rgba(255, 224, 130, 0.4) 50%,
+    rgba(140, 201, 110, 0.4) 60%,
+    transparent 80%
+  );
+}
+
+/* ----- now-bento.css ----- */
+[data-theme="matcha"] .mood-bad {
+  color: #568f39 !important;
+}
+
+[data-theme="matcha"] .dc-bad {
+  background: #8cc96e;
+}
+
+/* ----- now-design.css ----- */
+[data-theme="matcha"] body[data-page="now"] .st-off {
+  color: #879082;
+}
+
+/* ----- now.css ----- */
+[data-theme="matcha"] .now-card:nth-child(3n) .now-tape {
+  background: rgba(184, 221, 166, 0.8);
+  border-color: rgba(96, 160, 64, 0.45);
+}
+
+/* ----- portafolio.css ----- */
+[data-theme="matcha"] .pf-hero h1 {
+  text-shadow:
+    3px 3px 0 var(--pink-soft),
+    6px 6px 0 rgba(140, 201, 110, 0.35);
+}
+
+[data-theme="matcha"] .pf-backdrop {
+  background: rgba(43, 62, 33, 0.72);
+}
+
+/* ----- ranking-design.css ----- */
+[data-theme="matcha"] .rank-block .rank-name {
+  color: #1e3015 !important;
+}
+
+[data-theme="matcha"] .rank-block .rank-note {
+  color: #414c3c !important;
+}
+
+[data-theme="matcha"] .rank-medal .m-rib {
+  fill: #88c669;
+}
+
+/* ----- ranking-podium.css ----- */
+[data-theme="matcha"] .rk-stars i {
+  color: #c3c9c0;
+}
+
+[data-theme="matcha"] .cr-base {
+  fill: #88c669;
+  stroke: #598841;
+}
+
+/* ----- ranking.css ----- */
+[data-theme="matcha"] .rank-hero-deco {
+  background-image: radial-gradient(
+      circle at 12% 20%,
+      rgba(140, 201, 110, 0.18) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 88% 75%,
+      rgba(140, 201, 110, 0.12) 0%,
+      transparent 35%
+    );
+}
+
+[data-theme="matcha"] .rank-item[data-place="1"] {
+  background: linear-gradient(135deg, var(--pink-light), #f9fdf7);
+}
+
+/* ----- recomendaciones.css ----- */
+[data-theme="matcha"]
+  .menu-section[data-cat="anime"]
+  .menu-cover-wrapper::before {
+  border: 1px solid rgba(59, 100, 38, 0.2);
+}
+
+[data-theme="matcha"] .archive-card:hover {
+  box-shadow: 0 10px 20px rgba(96, 160, 64, 0.25);
+}
+
+[data-theme="matcha"] #search:focus {
+  box-shadow: 0 0 10px rgba(96, 160, 64, 0.2);
+}
+
+[data-theme="matcha"] .menu-card::before {
+  background: linear-gradient(
+      115deg,
+      transparent 35%,
+      rgba(255, 255, 255, 0.55) 45%,
+      rgba(255, 224, 130, 0.45) 50%,
+      rgba(140, 201, 110, 0.35) 56%,
+      transparent 66%
+    )
+    160% 0 / 250% 100% no-repeat;
+}
+
+/* ----- recs.css ----- */
+[data-theme="matcha"] .rec-poster::before {
+  border: 2px solid rgba(59, 100, 38, 0.2);
+}
+
+[data-theme="matcha"] .rec-note::before {
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(212, 234, 201, 0.9) 0 8px,
+    rgba(238, 247, 233, 0.9) 8px 16px
+  );
+  border: 1px solid rgba(59, 100, 38, 0.15);
+}
+
+[data-theme="matcha"] .rec-section mark {
+  color: #2b3e21 !important;
+}
+
+[data-theme="matcha"] .rec-box.con {
+  border-color: #c6e2b8;
+  box-shadow: 5px 5px 0 #c6e2b8;
+}
+
+[data-theme="matcha"] .rec-box.con h3 {
+  color: #446b31;
+}
+
+[data-theme="matcha"] .rec-box.con li {
+  color: #25341d;
+}
+
+[data-theme="matcha"] .rec-box.con li::before {
+  color: #568f39;
+}
+
+/* ----- shrines.css ----- */
+@media (max-width: 960px) {
+  [data-theme="matcha"] #shrine-detail:not(:empty) {
+    background: rgba(67, 87, 56, 0.65);
+  }
+}
+
+/* ----- sitemap.css ----- */
+[data-theme="matcha"] .map-search input:focus {
+  box-shadow:
+    3px 3px 0 var(--pink-main),
+    0 0 0 3px rgba(140, 201, 110, 0.25);
+}
+
+/* ----- styles.css ----- */
+[data-theme="matcha"] .btn-cluster::after {
+  background: rgba(186, 225, 167, 0.75);
+}
+
+[data-theme="matcha"] .irregular-gif-btn:hover .cluster-gif {
+  box-shadow:
+    6px 7px 0px var(--pink-deep),
+    0 0 16px rgba(96, 160, 64, 0.7);
+}
+
+[data-theme="matcha"] .vinyl-big {
+  box-shadow:
+    0 0 0 2px #fff,
+    4px 5px 0 var(--pink-dark),
+    0 0 18px rgba(140, 201, 110, 0.55);
+}
+
+[data-theme="matcha"] .vinyl-float-btn:hover .vinyl-big {
+  box-shadow: 0 0 25px rgba(96, 160, 64, 1);
+}
+
+[data-theme="matcha"] .nanni-loader-star {
+  box-shadow: 0 0 18px rgba(140, 201, 110, 0.45);
+}
+
+@media (max-width: 960px) {
+  [data-theme="matcha"] #shrine-detail:not(:empty) {
+    background: rgba(67, 87, 56, 0.6);
+  }
+}
+
+@media (max-width: 1100px) {
+  [data-theme="matcha"] .nav {
+    box-shadow:
+      -12px 0 0 var(--pink-soft),
+      -24px 0 40px rgba(67, 87, 56, 0.18);
+  }
+  [data-theme="matcha"] .nav-overlay {
+    background: rgba(52, 74, 41, 0.42);
+  }
+}
+
+/* ----- todo.css ----- */
+[data-theme="matcha"] .tab-btn {
+  box-shadow: 0 4px 10px rgba(180, 226, 157, 0.25);
+}
+
+[data-theme="matcha"] .tab-btn:hover {
+  box-shadow: 0 6px 14px rgba(180, 226, 157, 0.4);
+}
+
+[data-theme="matcha"] .tab-btn:active {
+  box-shadow: 0 2px 4px rgba(180, 226, 157, 0.2);
+}
+
+[data-theme="matcha"] .pendientes-table tr:hover {
+  background: #f6fcf3;
+}
+
+/* ----- tutoriales.css ----- */
+[data-theme="matcha"] .tut-card {
+  box-shadow: 6px 6px 0 rgba(67, 87, 56, 0.15);
+}
+
+[data-theme="matcha"] .cbox-wrapper {
+  box-shadow: 5px 5px 0 rgba(67, 87, 56, 0.12);
+}
+
+[data-theme="matcha"] .nanni-comments input:focus,
+[data-theme="matcha"] .nanni-comments textarea:focus {
+  box-shadow: 0 5px 0 rgba(96, 160, 64, 0.15);
+}
+
+[data-theme="matcha"] .comment-card {
+  box-shadow: 3px 3px 0 rgba(67, 87, 56, 0.1);
+}
+
+[data-theme="matcha"] .comment-card:hover {
+  box-shadow: 5px 5px 0 rgba(67, 87, 56, 0.15);
+}
+
+[data-theme="matcha"] .comment-date {
+  color: #8ea384;
+}
+
+[data-theme="matcha"] .tut-section {
+  box-shadow: 6px 6px 0 rgba(67, 87, 56, 0.15);
+}
+
+[data-theme="matcha"] .marquee-container {
+  box-shadow: 3px 3px 0 rgba(67, 87, 56, 0.15);
+}
+
+[data-theme="matcha"] .fortune-result {
+  background: #e3f4da;
+}
+
+[data-theme="matcha"] .code-block {
+  background: #2d3629;
+  box-shadow: 4px 4px 0 rgba(67, 87, 56, 0.15);
+}
+
+[data-theme="matcha"] .code-block pre::-webkit-scrollbar-track {
+  background: #21261e;
+}
+
+[data-theme="matcha"] .basics-group[data-group="css"] .basics-group-label {
+  background: #9bcb83;
+}
+
+[data-theme="matcha"] .basics-card[data-group="css"] {
+  border-left-color: #9bcb83;
+}

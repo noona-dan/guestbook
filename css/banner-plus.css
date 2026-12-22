@@ -1,0 +1,240 @@
+/* ========== BANNER PLUS · encabezados vistosos (estilo Guestbook) ========== */
+
+:is(
+    .guest-hero,
+    .requests-hero,
+    .tutorials-hero,
+    .map-hero,
+    .shrine-intro,
+    .wall-header,
+    .archive-banner,
+    h1.todo-title
+  ) {
+  --bp-line: var(--pink-dark);
+  --bp-dot: var(--pink-soft);
+  --bp-ring: var(--pink-main);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  box-sizing: border-box;
+  text-align: center;
+  padding: 46px 26px 44px !important;
+  margin: 16px auto 28px;
+  border: 4px solid var(--bp-line) !important;
+  border-radius: 34px !important;
+  background: linear-gradient(
+    180deg,
+    var(--white) 0%,
+    var(--pink-light) 100%
+  ) !important;
+  box-shadow:
+    inset 0 0 0 6px var(--white),
+    inset 0 0 0 8px var(--bp-dot),
+    8px 8px 0 var(--pink-soft),
+    16px 16px 0 var(--bp-ring) !important;
+}
+:is(
+    .guest-hero,
+    .requests-hero,
+    .tutorials-hero,
+    .map-hero,
+    .shrine-intro,
+    .wall-header,
+    .archive-banner,
+    h1.todo-title
+  )::before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  z-index: -1;
+  pointer-events: none;
+  border: 0;
+  border-radius: 24px;
+  opacity: 0.55;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1c1 6 4 9 11 11-7 2-10 5-11 11-1-6-4-9-11-11 7-2 10-5 11-11z' fill='%23ffd54f' stroke='%23fff' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E")
+      left -9px top -9px / 26px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.6A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z' fill='%23ff6f9f' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E")
+      right -9px top -9px / 24px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.6A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z' fill='%23ff6f9f' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E")
+      left -9px bottom -9px / 24px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1c1 6 4 9 11 11-7 2-10 5-11 11-1-6-4-9-11-11 7-2 10-5 11-11z' fill='%23ffd54f' stroke='%23fff' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E")
+      right -9px bottom -9px / 26px no-repeat;
+  animation: bpTwinkle 3.6s ease-in-out infinite;
+}
+:is(
+    .guest-hero,
+    .requests-hero,
+    .tutorials-hero,
+    .map-hero,
+    .shrine-intro,
+    .wall-header,
+    .archive-banner,
+    h1.todo-title
+  )::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: auto !important;
+  height: 12px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--bp-line) 0 10px,
+    var(--pink-soft) 10px 20px
+  ) !important;
+  box-shadow: none !important;
+  display: block !important;
+}
+:is(
+    .guest-hero,
+    .requests-hero,
+    .tutorials-hero,
+    .map-hero,
+    .shrine-intro .shrine-title,
+    .wall-header .wall-title,
+    .archive-banner h1
+  ) {
+  text-shadow: none;
+}
+:is(.guest-hero, .requests-hero, .tutorials-hero, .map-hero) h1,
+h1.todo-title,
+.archive-banner h1 {
+  position: relative;
+  color: var(--bp-line);
+  font-family: "Silkscreen", cursive;
+  font-size: clamp(28px, 5.4vw, 48px) !important;
+  letter-spacing: 4px !important;
+  text-shadow:
+    3px 3px 0 var(--pink-soft),
+    6px 6px 0 rgba(240, 98, 146, 0.35) !important;
+}
+h1.todo-title {
+  margin-bottom: 30px;
+}
+.archive-banner p,
+.archive-banner .archive-sub {
+  opacity: 0.9;
+  margin: 6px 0 0;
+  font-weight: 600;
+}
+:is(
+    .guest-hero,
+    .requests-hero,
+    .tutorials-hero,
+    .map-hero,
+    .shrine-intro,
+    .wall-header,
+    .archive-banner
+  )
+  > * {
+  position: relative;
+}
+.shrine-intro .shrine-title,
+.wall-header .wall-title {
+  font-size: clamp(24px, 4.6vw, 40px);
+  letter-spacing: 3px;
+  text-shadow:
+    3px 3px 0 var(--pink-soft),
+    6px 6px 0 rgba(240, 98, 146, 0.35);
+}
+
+@keyframes bpTwinkle {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+[data-theme="night"]
+  :is(
+    .guest-hero,
+    .requests-hero,
+    .tutorials-hero,
+    .map-hero,
+    .shrine-intro,
+    .wall-header,
+    .archive-banner,
+    h1.todo-title
+  ) {
+  --bp-line: #dddbcb;
+  --bp-dot: rgba(221, 219, 203, 0.16);
+  --bp-ring: #afb3e5;
+  background: #181f56 !important;
+  box-shadow:
+    inset 0 0 0 6px #0c1139,
+    inset 0 0 0 8px rgba(221, 219, 203, 0.35),
+    0 0 34px rgba(221, 219, 203, 0.22),
+    8px 8px 0 #181f56,
+    16px 16px 0 rgba(175, 179, 229, 0.35) !important;
+}
+[data-theme="night"]
+  :is(
+    .guest-hero,
+    .requests-hero,
+    .tutorials-hero,
+    .map-hero,
+    .shrine-intro,
+    .wall-header,
+    .archive-banner,
+    h1.todo-title
+  )::after {
+  background: repeating-linear-gradient(
+    -45deg,
+    #dddbcb 0 10px,
+    #afb3e5 10px 20px
+  ) !important;
+  opacity: 0.85;
+}
+[data-theme="night"]
+  :is(.guest-hero, .requests-hero, .tutorials-hero, .map-hero)
+  h1,
+[data-theme="night"] h1.todo-title,
+[data-theme="night"] .archive-banner h1,
+[data-theme="night"] .shrine-intro .shrine-title,
+[data-theme="night"] .wall-header .wall-title {
+  color: #b7bad4 !important;
+  text-shadow:
+    0 0 18px rgba(183, 186, 212, 0.55),
+    3px 3px 0 #0a0e33 !important;
+}
+
+@media (max-width: 600px) {
+  :is(
+      .guest-hero,
+      .requests-hero,
+      .tutorials-hero,
+      .map-hero,
+      .shrine-intro,
+      .wall-header,
+      .archive-banner,
+      h1.todo-title
+    ) {
+    padding: 34px 16px 34px !important;
+    box-shadow:
+      inset 0 0 0 5px var(--white),
+      inset 0 0 0 7px var(--bp-dot),
+      6px 6px 0 var(--pink-soft),
+      10px 10px 0 var(--bp-ring) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(
+      .guest-hero,
+      .requests-hero,
+      .tutorials-hero,
+      .map-hero,
+      .shrine-intro,
+      .wall-header,
+      .archive-banner,
+      h1.todo-title
+    )::before {
+    animation: none;
+  }
+}
