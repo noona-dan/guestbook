@@ -1,190 +1,166 @@
 <!DOCTYPE html>
-<html lang="en" data-site-base="https://nanni-archive.neocities.org/" data-active="https://noona-dan.github.io/guestbook/">
-<head>
-<link rel="icon" type="image/gif" href="https://static.vecteezy.com/system/resources/previews/024/704/141/non_2x/3d-illustration-icon-of-pink-writing-list-letter-with-feather-for-ui-ux-web-mobile-app-social-media-ads-png.png">
-<meta charset="UTF-8">
-<title>nanni-archive</title>
-
-<link rel="stylesheet" href="https://nanni-archive.neocities.org/css/styles.css">
-<link rel="stylesheet" href="css/guest.css">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="https://nanni-archive.neocities.org/js/layout.js"></script>
-
-</head>
-
-<body>
-
-<div class="page">
-
-<header class="header" id="site-header"></header>
-
-<!-- ========== HERO ========== -->
-
-<section class="guest-hero">
-
-  <h1><span class="pixel-star">✦</span> GUESTBOOK <span class="pixel-star">✦</span></h1>
-
-  <p class="tagline">Leave a little piece of yourself inside my archive ♡</p>
-
-  <div class="hero-counter">
-    <span id="guest-count">0</span>
-    visitors have signed my guestbook
-  </div>
-
-</section>
-
-<!-- ========== LAYOUT DOS COLUMNAS ========== -->
-
-<div class="guest-layout">
-
-  <aside class="guest-form-section">
-
-    <div class="guest-form-wrapper">
-
-      <div class="guest-form">
-
-        <h3>✦ SIGN MY GUESTBOOK ✦</h3>
-
-        <p class="form-intro">
-          Tell me about yourself, recommend something you love or simply leave a little message.
+<html data-active="https://noona-dan.github.io/guestbook/" data-site-base="https://nanni-archive.neocities.org/" lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <link href="https://nanni-archive.neocities.org/img/favicon.svg" rel="icon" type="image/svg+xml"/>
+    <link href="https://nanni-archive.neocities.org/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+    <link href="https://nanni-archive.neocities.org/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+    <title>
+      nanni-archive
+    </title>
+    <meta content="Sign the guestbook of nanni-archive." name="description"/>
+    <meta content="nanni-archive" property="og:site_name"/>
+    <meta content="website" property="og:type"/>
+    <meta content="nanni-archive" property="og:title"/>
+    <meta content="Sign the guestbook of nanni-archive." property="og:description"/>
+    <meta content="https://nanni-archive.neocities.org/guest.html" property="og:url"/>
+    <meta content="https://nanni-archive.neocities.org/img/preview.png" property="og:image"/>
+    <meta content="summary_large_image" name="twitter:card"/>
+    <meta content="#f06292" name="theme-color"/>
+    <link href="https://nanni-archive.neocities.org/css/styles.css" rel="stylesheet"/>
+    <link href="css/guest.css?v=20261228" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&amp;family=Silkscreen&amp;family=VT323&amp;display=swap" rel="stylesheet"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <script src="https://nanni-archive.neocities.org/js/layout.js"></script>
+    <link href="css/contraste.css?v=20261228" rel="stylesheet"/>
+    <link href="css/banner-plus.css?v=20261228" rel="stylesheet"/>
+    <link href="css/guest-night.css?v=20261228" rel="stylesheet"/>
+    <link href="css/night.css?v=20261228" rel="stylesheet"/>
+    <link href="css/matcha.css?v=20261228" rel="stylesheet"/>
+    <link href="css/extras.css?v=20261228" rel="stylesheet"/>
+  </head>
+  <body data-page="guest">
+    <div class="page">
+      <header class="header" id="site-header"></header>
+      <!-- ========== HERO ========== -->
+      <section class="guest-hero">
+        <h1 data-es-html='&lt;span class="pixel-star"&gt;✦&lt;/span&gt; LIBRO DE VISITAS &lt;span class="pixel-star"&gt;✦&lt;/span&gt;'>
+          <span class="pixel-star">✦</span>
+          GUESTBOOK
+          <span class="pixel-star">✦</span>
+        </h1>
+        <p class="tagline" data-es="Deja un pedacito de ti dentro de mi archivo ♡">
+          Leave a little piece of yourself inside my archive ♡
         </p>
-
-        <label>Name *</label>
-        <input type="text" id="guest-name" maxlength="35" placeholder="your name">
-
-        <label>Website (optional)</label>
-        <input type="text" id="guest-website" maxlength="150" placeholder="yourblog.com">
-
-        <label>Literary Recommendation</label>
-        <input type="text" id="guest-literaria" maxlength="120" placeholder="book, manga, novel...">
-
-        <label>Music Recommendation</label>
-        <input type="text" id="guest-musical" maxlength="120" placeholder="song, album or artist">
-
-        <label>Message *</label>
-        <textarea id="guest-message" maxlength="700" placeholder="write something cute..."></textarea>
-
-        <button class="guest-send" onclick="sendGuest()">✦ SEND MESSAGE ✦</button>
-
-        <div class="guest-note">Fields marked with * are required.</div>
-
+        <div class="hero-counter">
+          <span id="guest-count">0</span>
+          <span data-es="visitantes han firmado mi libro de visitas">visitors have signed my guestbook</span>
+        </div>
+      </section>
+      <!-- ========== LAYOUT DOS COLUMNAS ========== -->
+      <div class="guest-layout">
+        <aside class="guest-form-section">
+          <div class="guest-form-wrapper">
+            <div class="guest-form">
+              <h3 data-es="✦ FIRMA MI LIBRO DE VISITAS ✦">
+                ✦ SIGN MY GUESTBOOK ✦
+              </h3>
+              <p class="form-intro" data-es="Cuéntame sobre ti, recomienda algo que ames o simplemente deja un mensajito.">
+                Tell me about yourself, recommend something you love or simply leave a little message.
+              </p>
+              <label data-es="Nombre *">Name *</label>
+              <input id="guest-name" maxlength="35" placeholder="your name" type="text" data-es-placeholder="tu nombre"/>
+              <label data-es="Sitio web (opcional)">Website (optional)</label>
+              <input id="guest-website" maxlength="150" placeholder="yourblog.com" type="text" data-es-placeholder="tublog.com"/>
+              <label data-es="Recomendación literaria">Literary Recommendation</label>
+              <input id="guest-literaria" maxlength="120" placeholder="book, manga, novel..." type="text" data-es-placeholder="libro, manga, novela..."/>
+              <label data-es="Recomendación musical">Music Recommendation</label>
+              <input id="guest-musical" maxlength="120" placeholder="song, album or artist" type="text" data-es-placeholder="canción, álbum o artista"/>
+              <label data-es="Mensaje *">Message *</label>
+              <textarea id="guest-message" maxlength="700" placeholder="write something cute..." data-es-placeholder="escribe algo lindo..."></textarea>
+              <button class="guest-send" data-es="✦ ENVIAR MENSAJE ✦" onclick="sendGuest()">✦ SEND MESSAGE ✦</button>
+              <div class="guest-note" data-es="Los campos marcados con * son obligatorios.">
+                Fields marked with * are required.
+              </div>
+            </div>
+          </div>
+        </aside>
+        <main class="guest-feed" id="guest-list">
+          <div class="loading-msg" data-es="✦ cargando mensajes... ✦">
+            ✦ loading messages... ✦
+          </div>
+        </main>
       </div>
-
-    </div>
-
-  </aside>
-
- <main class="guest-feed" id="guest-list">
-  <div class="loading-msg">✦ loading messages... ✦</div>
-</main>
-
-</div>
-
-<!-- ========== POPUP ========== -->
-
-<div id="guest-popup" class="guest-popup">
-
-  <div class="popup-card">
-
-    <div class="popup-icon">♡</div>
-
-    <h2>Thank you!</h2>
-
-    <p>Your message has been added to my archive. I'll reply as soon as I can ♡</p>
-
-    <button onclick="closePopup()">OKAY ♡</button>
-
-  </div>
-
-</div>
-
-<!-- ========== STAMPS ========== -->
-
-<section class="stamps-section">
-
-  <img src="https://media1.tenor.com/m/R8T1SQ4S6J4AAAAd/animation.gif" loading="lazy" decoding="async">
-  <img src="https://media.tenor.com/5J0HvMUFAy4AAAAi/cat-separador.gif" loading="lazy" decoding="async">
-  <img src="https://media1.tenor.com/m/R8T1SQ4S6J4AAAAd/animation.gif" loading="lazy" decoding="async">
-
-</section>
-
-</div>
-<!-- ========== PLAYER (ESTILO Y2K DEVICE) ========== -->
-
-<div class="retro-player" id="draggable-player">
-
-  <div class="player-drag" id="player-header">
-    <span class="drag-dots">••• </span>
-    <button id="close-btn">✕</button>
-  </div>
-
-  <div class="player-screen">
-
-    <div class="screen-art">
-      <img src="img/5sosNEO.png" loading="lazy" decoding="async">
-    </div>
-
-    <div class="screen-info">
-
-      <div class="screen-status">
-        <span class="status-dot"></span>
-        NOW PLAYING
+      <!-- ========== POPUP ========== -->
+      <div class="guest-popup" id="guest-popup">
+        <div class="popup-card">
+          <div class="popup-icon">
+            ♡
+          </div>
+          <h2 data-es="¡Gracias!">
+            Thank you!
+          </h2>
+          <p data-es="Tu mensaje fue agregado a mi archivo. Responderé apenas pueda ♡">
+            Your message has been added to my archive. I'll reply as soon as I can ♡
+          </p>
+          <button data-es="LISTO ♡" onclick="closePopup()">OKAY ♡</button>
+        </div>
       </div>
-
-      <div class="screen-title">My English Love Affair</div>
-      <div class="screen-artist">5 Seconds of Summer</div>
-
-      <div class="progress-bar">
-        <div class="progress-fill"></div>
-      </div>
-
+      <!-- ========== STAMPS ========== -->
+      <section class="stamps-section">
+        <img decoding="async" loading="lazy" src="https://media1.tenor.com/m/R8T1SQ4S6J4AAAAd/animation.gif"/>
+        <img decoding="async" loading="lazy" src="https://media.tenor.com/5J0HvMUFAy4AAAAi/cat-separador.gif"/>
+        <img decoding="async" loading="lazy" src="https://media1.tenor.com/m/R8T1SQ4S6J4AAAAd/animation.gif"/>
+      </section>
     </div>
-
-  </div>
-
-  <div class="player-labels">
-    <span id="like-label" class="label-item">LIKE</span>
-    <span id="play-label" class="label-item active">
-      <span class="label-dot"></span> PLAY
-    </span>
-    <span class="label-item">PREVIOUS</span>
-    <span class="label-item">NEXT</span>
-  </div>
-
-  <div class="player-buttons">
-
-    <button id="like-btn" class="chrome-btn" title="Like">♡</button>
-
-    <button id="play-pause-btn" class="chrome-btn chrome-btn-main" title="Play/Pause">▶</button>
-
-    <button id="prev-btn" class="chrome-btn" title="Previous" disabled>⏮</button>
-
-    <button id="next-btn" class="chrome-btn" title="Next" disabled>⏭</button>
-
-  </div>
-
-  <div class="player-grille"></div>
-
-  <div class="vol-control">
-    <span>VOL</span>
-    <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.5">
-  </div>
-
-  <audio id="bg-audio" loop>
-    <source src="https://files.catbox.moe/so1llo.mp3" type="audio/mpeg">
-  </audio>
-
-</div>
-
-<button id="restore-btn" class="retro-player-mini" style="display:none;">
-  <span class="mini-icon">🎵</span> Player
-</button>
-<script src="js/guest.js"></script>
-
-</body>
-
+    <!-- ========== PLAYER (ESTILO Y2K DEVICE) ========== -->
+    <div class="retro-player" id="draggable-player">
+      <div class="player-drag" id="player-header">
+        <span class="drag-dots">•••
+        </span>
+        <button id="close-btn">✕</button>
+      </div>
+      <div class="player-screen">
+        <div class="screen-art">
+          <img decoding="async" loading="lazy" src="img/5sosNEO.webp"/>
+        </div>
+        <div class="screen-info">
+          <div class="screen-status" data-es-html='&lt;span class="status-dot"&gt;&lt;/span&gt; REPRODUCIENDO'>
+            <span class="status-dot"></span>
+            NOW PLAYING
+          </div>
+          <div class="screen-title">
+            My English Love Affair
+          </div>
+          <div class="screen-artist">
+            5 Seconds of Summer
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+      <div class="player-labels">
+        <span class="label-item" id="like-label" data-es="ME GUSTA">LIKE</span>
+        <span class="label-item active" id="play-label">
+          <span class="label-dot"></span>
+          <span data-es="REPRODUCIR">PLAY</span>
+        </span>
+        <span class="label-item" data-es="ANTERIOR">PREVIOUS</span>
+        <span class="label-item" data-es="SIGUIENTE">NEXT</span>
+      </div>
+      <div class="player-buttons">
+        <button class="chrome-btn" id="like-btn" title="Like" data-es-title="Me gusta">♡</button>
+        <button class="chrome-btn chrome-btn-main" id="play-pause-btn" title="Play/Pause" data-es-title="Reproducir/Pausa">▶</button>
+        <button class="chrome-btn" disabled="" id="prev-btn" title="Previous" data-es-title="Anterior">⏮</button>
+        <button class="chrome-btn" disabled="" id="next-btn" title="Next" data-es-title="Siguiente">⏭</button>
+      </div>
+      <div class="player-grille"></div>
+      <div class="vol-control">
+        <span>VOL</span>
+        <input id="volume-slider" max="1" min="0" step="0.1" type="range" value="0.5"/>
+      </div>
+      <audio id="bg-audio" loop="">
+        <source src="https://files.catbox.moe/so1llo.mp3" type="audio/mpeg"/>
+      </audio>
+    </div>
+    <button class="retro-player-mini" data-es-html='&lt;span class="mini-icon"&gt;🎵&lt;/span&gt; Reproductor' id="restore-btn" style="display:none;">
+      <span class="mini-icon">🎵</span>
+      Player
+    </button>
+    <script src="js/guest.js?v=20261228"></script>
+    <script src="js/general.js?v=20261228"></script>
+  </body>
 </html>
