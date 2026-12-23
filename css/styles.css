@@ -2905,3 +2905,19 @@ body,
     background: rgba(8, 10, 28, 0.55);
   }
 }
+
+@media (min-width: 1101px) and (max-width: 1320px) {
+  .header {
+    gap: 8px;
+  }
+
+  .phone {
+    font-size: 11px;
+  }
+
+  .nav > a,
+  .nav-group-btn {
+    padding: 9px 7px;
+    font-size: 10px;
+  }
+}
