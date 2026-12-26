@@ -903,3 +903,244 @@ html body:not(#_) :is(.novedades-titlebar, .marquee-container) {
 html body:not(#_) .about-archive-container .swatch-box {
   border: 2px solid color-mix(in srgb, var(--pink-dark) 55%, transparent) !important;
 }
+
+/* === NAVBAR CON ONDA (solo texto) === */
+@property --nx { syntax: '<length>'; inherits: true; initial-value: -300px; }
+@media (min-width: 1101px) {
+  html body:not(#_) #site-header .nav {
+    position: relative;
+    z-index: 20;
+    isolation: isolate;
+    align-items: center;
+    min-height: 52px;
+    margin-top: 16px;
+    padding: 0 10px;
+    background: none !important;
+    transition: --nx 0.6s cubic-bezier(0.34, 1.3, 0.64, 1);
+  }
+  /* la barra va en una capa aparte para recortar la onda sin cortar los submenús */
+  html body:not(#_) #site-header .nav::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 22px;
+    background: var(--white);
+    --onda: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='200'%3E%3Cpath d='M0 0C26 0 32 3 42 10C52 18 60 20 70 20S88 18 98 10C108 3 114 0 140 0V200H0Z'/%3E%3C/svg%3E");
+    -webkit-mask: linear-gradient(#000 0 0) left / calc(var(--nx) - 69.5px) 100% no-repeat,
+      var(--onda) calc(var(--nx) - 70px) 0 / 140px 200px no-repeat,
+      linear-gradient(#000 0 0) calc(var(--nx) + 69.5px) 0 / 100% 100% no-repeat;
+    mask: linear-gradient(#000 0 0) left / calc(var(--nx) - 69.5px) 100% no-repeat,
+      var(--onda) left calc(var(--nx) - 70px) top 0 / 140px 200px no-repeat,
+      linear-gradient(#000 0 0) left calc(var(--nx) + 69.5px) top 0 / 3000px 100% no-repeat;
+  }
+  html body:not(#_) #site-header .nav .nav-bump { display: none !important; }
+  /* puntito que señala, dentro de la onda */
+  html body:not(#_) #site-header .nav::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: calc(var(--nx) - 6px);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--pink-dark);
+  }
+  html body:not(#_) #site-header .nav > a.active,
+  html body:not(#_) #site-header .nav > .nav-group.active > .nav-group-btn {
+    background: none !important;
+    box-shadow: none !important;
+    color: var(--pink-dark) !important;
+    font-weight: 700;
+    transform: translateY(5px);
+  }
+}
+
+/* === PESTAÑAS DE SORTEO, FILTROS Y BOTÓN DE PENDIENTES === */
+@media (min-width: 761px) {
+  html body:not(#_) .floating-menu {
+    right: 8px !important;
+    gap: 6px !important;
+    align-items: flex-end;
+    background: none !important;
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  html body:not(#_) .floating-menu .menu-btn {
+    width: 92px;
+    margin: 0;
+    padding: 7px 8px;
+    font-size: 11px;
+    text-align: center;
+    color: var(--white) !important;
+    text-shadow: none;
+    animation: none;
+    border-radius: 999px !important;
+  }
+  html body:not(#_) .floating-menu .menu-btn:hover {
+    transform: translateX(-4px);
+    padding: 7px 8px;
+  }
+}
+/* filtros con aire: buscador arriba, categorías y opciones en sus filas */
+html body:not(#_) .archive-controls {
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 36px;
+}
+html body:not(#_) .archive-controls #search { flex: 1 1 100%; }
+html body:not(#_) .archive-controls :is(.filters, .archive-filters) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: none !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+/* pendientes: píldora pequeña abajo a la izquierda */
+html body:not(#_) .btn-todo-vertical {
+  top: auto !important;
+  bottom: 62px !important;
+  left: 10px !important;
+  flex-direction: row;
+  gap: 6px;
+  padding: 8px 14px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: color-mix(in srgb, var(--white) 92%, transparent) !important;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--pink-dark) 25%, transparent) !important;
+  animation: none;
+}
+html body:not(#_) .btn-todo-vertical .todo-label {
+  writing-mode: horizontal-tb;
+  transform: none;
+  margin: 0;
+  font-size: 10px;
+  color: var(--pink-dark);
+  text-shadow: none;
+}
+html body:not(#_) .btn-todo-vertical .todo-count { display: none; }
+html body:not(#_) .btn-todo-vertical .todo-icon-bounce { font-size: 13px !important; }
+
+/* === NAVBAR ROSA DE CRISTAL === */
+@media (min-width: 1101px) {
+  html body:not(#_) #site-header .nav::before {
+    background: linear-gradient(180deg,
+      color-mix(in srgb, var(--white) 35%, transparent), transparent 55%),
+      color-mix(in srgb, var(--pink-main) 28%, var(--white)) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(170%);
+    backdrop-filter: blur(14px) saturate(170%);
+  }
+}
+
+/* === PENDIENTES LLAMATIVO === */
+html body:not(#_) .btn-todo-vertical {
+  padding: 11px 18px !important;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--white) 40%, transparent), transparent 55%),
+    var(--pink-dark) !important;
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--white) 75%, transparent),
+    0 0 0 4px color-mix(in srgb, var(--pink-main) 40%, transparent),
+    0 8px 20px color-mix(in srgb, var(--pink-dark) 45%, transparent) !important;
+  animation: brilloPendientes 2.4s ease-in-out infinite;
+}
+html body:not(#_) .btn-todo-vertical .todo-label { color: var(--white); font-size: 12px; font-weight: 700; }
+html body:not(#_) .btn-todo-vertical .todo-icon-bounce { font-size: 16px !important; }
+html body:not(#_) .btn-todo-vertical .todo-count { display: inline; color: var(--yellow-accent); background: none; border: 0; box-shadow: none; position: static; }
+@keyframes brilloPendientes { 50% { transform: translateY(-4px); filter: brightness(1.15); } }
+@media (prefers-reduced-motion: reduce) { html body:not(#_) .btn-todo-vertical { animation: none; } }
+
+/* === BOTONES DE SORTEO DE CRISTAL === */
+html body:not(#_) .floating-menu .menu-btn {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--white) 80%, transparent),
+      color-mix(in srgb, var(--pink-main) 30%, transparent) 60%,
+      color-mix(in srgb, var(--white) 55%, transparent)),
+    color-mix(in srgb, var(--white) 45%, transparent) !important;
+  color: var(--pink-deep) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  backdrop-filter: blur(12px) saturate(180%);
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--white) 90%, transparent),
+    inset -2px -3px 8px color-mix(in srgb, var(--pink-main) 35%, transparent),
+    0 6px 14px color-mix(in srgb, var(--pink-deep) 35%, transparent) !important;
+}
+
+/* === CARTA DEL RESULTADO: SE SEPARA DEL FONDO === */
+html body:not(#_) .overlay {
+  background: rgba(45, 5, 30, 0.68) !important;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+html body:not(#_) .overlay .card-modal {
+  background: linear-gradient(160deg, var(--white), color-mix(in srgb, var(--pink-soft) 55%, var(--white))) !important;
+  box-shadow: inset 0 0 0 2px var(--white),
+    0 0 0 6px color-mix(in srgb, var(--pink-main) 55%, transparent),
+    0 24px 60px rgba(30, 0, 20, 0.55) !important;
+}
+html body:not(#_) .overlay .modal-intro-title { color: var(--pink-dark) !important; }
+
+/* === PENDIENTES MÁS SUAVE === */
+html body:not(#_) .btn-todo-vertical {
+  padding: 10px 16px !important;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--white) 60%, transparent), transparent 60%),
+    color-mix(in srgb, var(--pink-main) 48%, var(--white)) !important;
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--white) 85%, transparent),
+    0 6px 14px color-mix(in srgb, var(--pink-dark) 28%, transparent) !important;
+  animation: none;
+}
+html body:not(#_) .btn-todo-vertical .todo-label { color: var(--pink-deep); }
+html body:not(#_) .btn-todo-vertical .todo-count { color: var(--pink-dark); }
+
+/* === AIRE EN LAS BARRAS DE FILTROS DE TODO EL SITIO === */
+html body:not(#_) .page :is(.filter-container, .filter-bar, .pf-filters, .map-filters, .category-tabs, .shrine-alphabet, .sr-filters) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  height: auto;
+  padding: 18px 22px !important;
+  margin-top: 28px;
+  margin-bottom: 28px;
+  border-radius: 28px !important;
+}
+html body:not(#_) .page :is(.filter-container, .filter-bar, .map-filters, .category-tabs, .shrine-alphabet, .sr-filters) {
+  justify-content: center;
+}
+html body:not(#_) .page :is(.pf-tabs, .filter-group, .rk-chips, .pl-chips, .now-chips, .basics-chips, .pf-chips) {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+/* sin placa propia detrás de los botones cuando ya están dentro de una barra */
+html body:not(#_) .page .pf-tabs {
+  background: none !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+html body:not(#_) .page .filter-container > :is(input, .search-bar, :has(> input)) { flex: 1 1 100%; width: 100%; max-width: 100%; margin: 0 0 4px; }
+html body:not(#_) .page #toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: 28px 0;
+}
+html body:not(#_) .page #toolbar .filter-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 24px;
+  column-gap: 14px;
+  row-gap: 12px;
+}
+
+/* === CÓDIGO DE TUTORIALES LEGIBLE: cristal oscuro en rosa y matcha === */
+html:not([data-theme="night"]) body:not(#_) .page .code-block {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.12), transparent 40%), #4a1029 !important;
+}
+html[data-theme="matcha"] body:not(#_) .page .code-block {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.12), transparent 40%), #22331a !important;
+}
