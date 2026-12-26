@@ -701,3 +701,79 @@ html[data-theme="night"] #site-header .phone:hover span {
     box-shadow: 0 0 0 3px var(--pink-deep), 5px 6px 0 3px var(--pink-dark), 0 0 24px 8px rgba(255, 224, 130, 0.9);
   }
 }
+
+/* === MISMO ESTILO QUE EL NAVBAR === */
+
+/* Marco principal: sin borde doble ni sombras escalonadas */
+html body .page {
+  border: 1px solid color-mix(in srgb, var(--pink-main) 35%, transparent);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--pink-dark) 22%, transparent);
+}
+
+/* Cajas: fondo rosa suave y borde fino */
+html body :is(.chat-box, .gacha-container, .novedades-window, .specialty,
+  .intro-text, .news-item, .win, .archive-win, .product-card, .rank-block) {
+  background: color-mix(in srgb, var(--pink-light) 55%, var(--white));
+  border: 1px solid color-mix(in srgb, var(--pink-main) 35%, transparent);
+  border-radius: 22px;
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--pink-dark) 14%, transparent);
+}
+
+/* Imágenes principales */
+html body :is(.hero-image, .hero, .page-hero) {
+  border: 1px solid color-mix(in srgb, var(--pink-main) 35%, transparent);
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--pink-dark) 20%, transparent);
+}
+
+/* Barras y botones en forma de píldora, como el menú activo */
+html body :is(.marquee-container, .novedades-titlebar, .btn, .btns, .btn-horario) {
+  border: 0;
+  box-shadow: 0 3px 8px color-mix(in srgb, var(--pink-dark) 22%, transparent);
+}
+
+html body :is(.btn, .btns, .btn-horario) {
+  border-radius: 999px;
+}
+
+/* === FONDO CON IMAGEN === */
+html body { --fondo: url("../img/fondo-dia.jpg"); }
+html[data-theme="night"] body { --fondo: url("../img/fondo-noche.jpg"); }
+html[data-theme="matcha"] body { --fondo: url("../img/fondo-matcha.jpg"); }
+
+html body,
+html[data-theme] body,
+html[data-theme="night"] body[data-page] {
+  background: var(--fondo) top left / 260px repeat fixed !important;
+}
+
+/* === MÁS DELICADO: SIN FRANJAS NI BORDES APILADOS === */
+
+/* Franjas tipo caramelo de las portadas */
+html body:not(#_) :is(.guest-hero, .requests-hero, .tutorials-hero, .map-hero,
+  .shrine-intro, .wall-header, .archive-banner, .quotes-hero, .rank-hero,
+  .now-hero, .pf-hero, .diario-header)::after {
+  display: none !important;
+}
+
+/* Un solo borde fino y una sombra suave */
+html body:not(#_) :is(.page, .guest-hero, .requests-hero, .tutorials-hero, .map-hero,
+  .shrine-intro, .shrine-container, .wall-header, .album-wall-section,
+  .archive-banner, .quotes-hero, .rank-hero, .now-hero, .pf-hero, .page-hero,
+  .hero, .diario-page, .about-archive-container, .guest-form-wrapper,
+  .cbox-wrapper, .retro-player, .social-card, .lost-win, .basics-menu,
+  .catalog, .menu-section, .now-card, .quote-board, .popup-card,
+  .lightbox-box, .detail-card, .nav-sub-in, .ns-box, .nanni-loader-inner) {
+  border: 1px solid color-mix(in srgb, var(--pink-main) 40%, transparent) !important;
+  outline: 0 !important;
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--pink-dark) 12%, transparent) !important;
+}
+
+/* Títulos con sombra más ligera */
+html body:not(#_) :is(h1, h2, .rec-title, .todo-title, .wall-title, .shrine-title) {
+  text-shadow: 1px 1px 0 var(--pink-soft);
+}
+
+/* La portada con foto conserva su texto legible */
+html body:not(#_) :is(.page-hero, .hero) h1 {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+}
