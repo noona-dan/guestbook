@@ -777,3 +777,129 @@ html body:not(#_) :is(h1, h2, .rec-title, .todo-title, .wall-title, .shrine-titl
 html body:not(#_) :is(.page-hero, .hero) h1 {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
 }
+
+/* === CRISTAL LÍQUIDO (en lugar de bordes) === */
+
+html body:not(#_) .page {
+  background: color-mix(in srgb, var(--white) 72%, transparent) !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: inset 0 1px 2px #fff6, inset 0 0 28px #ffffff40, 0 18px 40px #0003 !important;
+}
+
+/* Cajas de cristal */
+html body:not(#_) :is(.about-archive-container, .album-note, .album-wall-section, .archive-card, .archive-win, .article-container, .bar-container, .basics-menu, .bio-block, .bio-block-icon, .btn-card, .card, .card-btn, .card-go-btn, .card-modal, .catalog, .cbox-modal-header, .cbox-wrapper, .chart-card, .chat-box, .code-block, .comment-card, .demo-box, .demo-card, .detail-card, .detail-panel, .diario-header, .diario-page, .dni-photo-wrapper, .fav-card, .fav-item, .filter-container, .floating-menu, .fortune-card, .gacha-container, .gratitude-box, .guest-card, .guest-form-wrapper, .guest-hero, .guest-reply-header, .handwritten-note, .hero, .hero-counter, .hero-diary, .hero-image, .hero-now, .hero-quotes, .hero-rank, .hq-panel, .info-card, .input-container, .lightbox-box, .lost-win, .map-hero, .marquee-container, .menu-btn, .menu-card, .menu-cover, .menu-cover-wrapper, .menu-section, .mini-card, .mini-section, .news-item, .notebook-board, .notebook-page, .novedades-titlebar, .novedades-window, .now-card, .now-hero, .now-section-title, .ns-box, .ns-item, .page-hero, .pendientes-table, .pf-card, .pf-dialog, .pf-hero, .photo-card, .pin-note, .pl-card, .player-screen, .polaroid, .polaroid-frame, .polaroid-photo, .popup-card, .product-card, .promo-card, .promo-card-short, .quote-board, .quotes-hero, .rank-block, .rank-hero, .rank-item, .rec-box, .rec-lang-note, .rec-note, .rec-section, .requests-hero, .rest-item, .retro-player, .retro-player-mini, .schedule-window, .short-polaroid, .shrine-container, .shrine-intro, .social-card, .specialty, .sr-box, .sr-item, .stat-card, .stop-card, .table-wrapper, .tag-box, .tag-card, .tarot-card, .terminal-container, .terminal-header, .tool-card, .track-item, .tut-card, .tut-section, .tutorials-hero, .wall-header, .washi-tape-header, .win, .win-bar, .win-header, .workspace-card, .workspace-header) {
+  background-color: color-mix(in srgb, var(--white) 45%, transparent) !important;
+  background-image: linear-gradient(135deg, #ffffff66, transparent 45%,
+    color-mix(in srgb, var(--pink-main) 18%, transparent)) ;
+  border-color: transparent !important;
+  outline: 0 !important;
+  border-radius: 26px !important;
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  backdrop-filter: blur(14px) saturate(150%);
+  box-shadow: inset 1px 1px 1px #ffffffb3, inset -1px -1px 2px #ffffff59,
+    inset 0 0 18px #ffffff40,
+    0 10px 24px color-mix(in srgb, var(--pink-dark) 20%, transparent) !important;
+}
+
+/* Botones como gotas */
+html body:not(#_) :is(.alpha-btn, .archive-filters, .back-btn, .basics-chip, .btn, .btn-action, .btn-back, .btn-back-top, .btn-basics, .btn-copy, .btn-download, .btn-export, .btn-filter, .btn-horario, .btn-opina-modal, .btn-request, .btn-slot, .btn-small, .btn-special, .btn-theme, .btn-tile, .btn-todo-vertical, .btns, .chip, .chrome-btn, .close-btn, .cloud-tag, .demo-btn, .element-tag, .ext-chip, .filter-bar, .filter-btn, .filter-count, .filter-group, .filters, .g-tag, .hashtag-pill, .hdr-btn, .irregular-gif-btn, .lost-buttons, .map-chip, .map-chip-new, .map-filters, .mini-tag, .more-btn, .my-button-frame, .now-chips, .pf-btn, .pf-chip, .pf-filters, .pf-preview-tag, .pf-tabs, .pf-tags, .photo-id-tag, .pl-chip, .progress-btn, .rec-lang-btn, .rec-like-btn, .rk-chip, .sc-tag, .sr-filters, .stat-chip, .tab-btn, .tag, .tag-hint, .tag-info, .tag-num, .theme-btn, .toggle-tracks-btn, .view-btn, .vinyl-float-btn) {
+  border-color: transparent !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 2px 3px #ffffffb3, inset 0 -3px 6px #0000001f,
+    0 6px 14px color-mix(in srgb, var(--pink-dark) 25%, transparent) !important;
+}
+
+/* Campos hundidos */
+html body:not(#_) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), textarea, select) {
+  border-color: transparent !important;
+  border-radius: 18px;
+  box-shadow: inset 3px 3px 8px #00000021, inset -3px -3px 8px #ffffffb3 !important;
+}
+
+html body:not(#_) hr {
+  border: 0;
+  height: 4px;
+  border-radius: 4px;
+  box-shadow: inset 1px 1px 3px #0002, inset -1px -1px 2px #fff9;
+}
+
+/* === SIN LÍNEAS === */
+html body:not(#_) *:not(input[type="checkbox"]):not(input[type="radio"]):not([class*="spin"]):not([class*="loader"]) {
+  border-color: transparent !important;
+}
+
+html body:not(#_) hr {
+  box-shadow: none;
+}
+
+/* === CONTRASTE === */
+html body:not(#_) :is(.novedades-titlebar, .marquee-container, .win-bar, .win-header,
+  .terminal-header, .workspace-header, .cbox-modal-header, .washi-tape-header,
+  .btn-card, .card-btn, .card-go-btn, .menu-btn) {
+  background-color: var(--pink-dark) !important;
+  background-image: linear-gradient(180deg, #ffffff33, transparent 55%) !important;
+}
+
+html body:not(#_) :is(.novedades-titlebar, .marquee-container) {
+  color: var(--white);
+  text-shadow: 0 1px 3px #0006;
+}
+
+/* Cajas más opacas para leer mejor sobre el encaje */
+html body:not(#_) :is(.chat-box, .gacha-container, .novedades-window, .specialty,
+  .news-item, .win, .archive-win, .product-card, .rank-block, .now-card,
+  .social-card, .detail-card, .pl-card, .comment-card, .info-card) {
+  background-color: color-mix(in srgb, var(--white) 85%, transparent) !important;
+}
+/* Muestras de color: conservan su color real y se distinguen del fondo */
+html body:not(#_) .about-archive-container .swatch-box {
+  border: 2px solid color-mix(in srgb, var(--pink-dark) 55%, transparent) !important;
+}
+
+/* === BASE SÓLIDA + CRISTAL MÁS NOTORIO === */
+html body:not(#_) .page {
+  background-color: color-mix(in srgb, var(--pink-light) 60%, var(--white)) !important;
+  /* manchas de color: es lo que el cristal difumina */
+  background-image:
+    radial-gradient(ellipse 42% 16% at 12% 17%, color-mix(in srgb, var(--pink-main) 48%, transparent), transparent 100%),
+    radial-gradient(ellipse 38% 18% at 90% 39%, color-mix(in srgb, var(--yellow-accent) 45%, transparent), transparent 100%),
+    radial-gradient(ellipse 42% 18% at 16% 64%, color-mix(in srgb, var(--pink-dark) 26%, transparent), transparent 100%),
+    radial-gradient(ellipse 40% 17% at 84% 82%, color-mix(in srgb, var(--pink-main) 42%, transparent), transparent 100%) !important;
+  background-size: 100% 900px !important;
+  background-repeat: repeat-y !important;
+}
+
+html body:not(#_) :is(.about-archive-container, .intro-text, .album-note, .album-wall-section, .archive-card, .archive-win, .article-container, .bar-container, .basics-menu, .bio-block, .bio-block-icon, .btn-card, .card, .card-btn, .card-go-btn, .card-modal, .catalog, .cbox-modal-header, .cbox-wrapper, .chart-card, .chat-box, .code-block, .comment-card, .demo-box, .demo-card, .detail-card, .detail-panel, .diario-header, .diario-page, .dni-photo-wrapper, .fav-card, .fav-item, .filter-container, .floating-menu, .fortune-card, .gacha-container, .gratitude-box, .guest-card, .guest-form-wrapper, .guest-hero, .guest-reply-header, .handwritten-note, .hero, .hero-counter, .hero-diary, .hero-image, .hero-now, .hero-quotes, .hero-rank, .hq-panel, .info-card, .input-container, .lightbox-box, .lost-win, .map-hero, .marquee-container, .menu-btn, .menu-card, .menu-cover, .menu-cover-wrapper, .menu-section, .mini-card, .mini-section, .news-item, .notebook-board, .notebook-page, .novedades-titlebar, .novedades-window, .now-card, .now-hero, .now-section-title, .ns-box, .ns-item, .page-hero, .pendientes-table, .pf-card, .pf-dialog, .pf-hero, .photo-card, .pin-note, .pl-card, .player-screen, .polaroid, .polaroid-frame, .polaroid-photo, .popup-card, .product-card, .promo-card, .promo-card-short, .quote-board, .quotes-hero, .rank-block, .rank-hero, .rank-item, .rec-box, .rec-lang-note, .rec-note, .rec-section, .requests-hero, .rest-item, .retro-player, .retro-player-mini, .schedule-window, .short-polaroid, .shrine-container, .shrine-intro, .social-card, .specialty, .sr-box, .sr-item, .stat-card, .stop-card, .table-wrapper, .tag-box, .tag-card, .tarot-card, .terminal-container, .terminal-header, .tool-card, .track-item, .tut-card, .tut-section, .tutorials-hero, .wall-header, .washi-tape-header, .win, .win-bar, .win-header, .workspace-card, .workspace-header) {
+  background-color: color-mix(in srgb, var(--white) 38%, transparent) !important;
+  background-image: linear-gradient(135deg,
+    color-mix(in srgb, var(--white) 75%, transparent),
+    transparent 42%, transparent 70%,
+    color-mix(in srgb, var(--white) 35%, transparent)) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  backdrop-filter: blur(16px) saturate(180%);
+  /* filo brillante y sombra para que la placa flote */
+  box-shadow:
+    inset 0 0 0 1.5px color-mix(in srgb, var(--white) 90%, transparent),
+    inset 2px 3px 8px color-mix(in srgb, var(--white) 70%, transparent),
+    inset -2px -3px 10px color-mix(in srgb, var(--pink-main) 22%, transparent),
+    0 14px 30px color-mix(in srgb, var(--pink-dark) 28%, transparent) !important;
+}
+
+/* === barras y botones de color === */
+html body:not(#_) :is(.novedades-titlebar, .marquee-container, .win-bar, .win-header,
+  .terminal-header, .workspace-header, .cbox-modal-header, .washi-tape-header,
+  .btn-card, .card-btn, .card-go-btn, .menu-btn) {
+  background-color: var(--pink-dark) !important;
+  background-image: linear-gradient(180deg, #ffffff33, transparent 55%) !important;
+}
+
+html body:not(#_) :is(.novedades-titlebar, .marquee-container) {
+  color: var(--white);
+  text-shadow: 0 1px 3px #0006;
+}
+
+
+html body:not(#_) .about-archive-container .swatch-box {
+  border: 2px solid color-mix(in srgb, var(--pink-dark) 55%, transparent) !important;
+}
