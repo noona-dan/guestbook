@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  /* ========== PAGE LOADER ========== */
+  /* CARGA */
   (function () {
     if (document.querySelector('.nanni-loader')) return;
     var loader = document.createElement('div');
@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   })();
 
-  /* ========== SOUNDS (stronger + cuter) ========== */
+  /* SONIDOS */
   var soundEnabled = true;
   try {
     if (localStorage.getItem('nanni-sound') === 'off') soundEnabled = false;
@@ -52,77 +52,106 @@ document.addEventListener('DOMContentLoaded', () => {
     return audioCtx;
   }
 
-  var SOUND_BOOST = 15;
-
-  var master = null;
-  function getMaster(ctx) {
-    if (!master) {
-      var comp = ctx.createDynamicsCompressor();
-      comp.threshold.value = -6;
-      comp.knee.value = 0;
-      comp.ratio.value = 20;
-      comp.attack.value = 0.001;
-      comp.release.value = 0.1;
-      comp.connect(ctx.destination);
-      master = comp;
+  /* Sonidos de hada: campanitas de cristal, polvo brillante y un halo suave */
+  var VOLUME = 0.8;
+  var bus = null;
+  function getBus(ctx) {
+    if (!bus) {
+      bus = ctx.createGain();
+      bus.gain.value = VOLUME;
+      /* halo: reverberación corta generada en el navegador */
+      var len = Math.floor(ctx.sampleRate * 0.7);
+      var impulse = ctx.createBuffer(2, len, ctx.sampleRate);
+      for (var c = 0; c < 2; c++) {
+        var data = impulse.getChannelData(c);
+        for (var i = 0; i < len; i++) {
+          data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3);
+        }
+      }
+      var reverb = ctx.createConvolver();
+      var air = ctx.createBiquadFilter();
+      var wet = ctx.createGain();
+      reverb.buffer = impulse;
+      air.type = 'highpass';
+      air.frequency.value = 1800;
+      wet.gain.value = 0.55;
+      bus.connect(ctx.destination);
+      bus.connect(air);
+      air.connect(reverb);
+      reverb.connect(wet);
+      wet.connect(ctx.destination);
     }
-    return master;
+    return bus;
   }
 
-  function blip(freq, dur, vol, type, slideTo) {
+  function chime(freq, at, dur, vol) {
     if (!soundEnabled) return;
     var ctx = ensureAudio();
     if (!ctx) return;
-    try {
+    var t = ctx.currentTime + (at || 0);
+    /* nota, gemela desafinada (titileo) y destello agudo */
+    [[1, 1, 1], [1.003, 0.7, 1], [2, 0.18, 0.6]].forEach(function (h) {
       var osc = ctx.createOscillator();
       var gain = ctx.createGain();
-      osc.type = type || 'sine';
-      osc.frequency.setValueAtTime(freq, ctx.currentTime);
-      if (slideTo) {
-        osc.frequency.exponentialRampToValueAtTime(
-          slideTo,
-          ctx.currentTime + (dur || 0.1),
-        );
-      }
-      gain.gain.setValueAtTime((vol || 0.08) * SOUND_BOOST, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + (dur || 0.1));
+      var end = t + dur * h[2];
+      osc.type = 'sine';
+      osc.frequency.value = freq * h[0];
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(vol * h[1], t + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.0001, end);
       osc.connect(gain);
-      gain.connect(getMaster(ctx));
-      osc.start(ctx.currentTime);
-      osc.stop(ctx.currentTime + (dur || 0.1) + 0.02);
-    } catch (e) {}
+      gain.connect(getBus(ctx));
+      osc.start(t);
+      osc.stop(end + 0.02);
+    });
   }
 
-  function playPop() {
-    blip(880, 0.07, 0.09, 'sine');
-    setTimeout(function () {
-      blip(1320, 0.06, 0.06, 'sine');
-    }, 40);
+  /* Escala pentatónica aguda */
+  var NOTES = [2093, 2349.32, 2637.02, 3135.96, 3520, 4186.01, 4698.63, 5274.04, 6271.93];
+
+  /* motitas de brillo */
+  function dust(n, vol, from) {
+    for (var i = 0; i < n; i++) {
+      chime(5200 + Math.random() * 2800, (from || 0.04) + Math.random() * 0.16, 0.07, vol * 0.3);
+    }
   }
-  function playSoft() {
-    blip(520, 0.1, 0.07, 'triangle', 780);
+
+  /* toca posiciones de la escala: paso entre notas, duración, volumen */
+  function play(steps, gap, dur, vol, base) {
+    steps.forEach(function (s, i) {
+      chime(NOTES[(base || 0) + s], i * gap, dur, vol);
+    });
   }
-  function playCopy() {
-    blip(980, 0.06, 0.08, 'sine');
-    setTimeout(function () {
-      blip(1400, 0.08, 0.07, 'sine');
-    }, 50);
-    setTimeout(function () {
-      blip(1800, 0.07, 0.05, 'sine');
-    }, 100);
+
+  /* cada figura es un gesto distinto de la misma varita */
+  var FIGURES = {
+    gota: function (b) { play([0, 3], 0.05, 0.22, 0.034, b); dust(1, 0.034); },
+    campanita: function (b) { play([2], 0, 0.34, 0.04, b); play([4], 0, 0.2, 0.016, b); dust(2, 0.03, 0.09); },
+    cascada: function (b) { play([0, 1, 2, 4], 0.032, 0.2, 0.028, b); dust(3, 0.028); },
+    lluvia: function (b) { play([4, 3, 1, 0], 0.038, 0.2, 0.028, b); dust(2, 0.028); },
+    aleteo: function (b) { play([2, 3, 2, 3, 4], 0.026, 0.12, 0.026, b); dust(2, 0.026); },
+    salto: function (b) { play([0, 4, 2, 5], 0.042, 0.18, 0.028, b); dust(2, 0.028); },
+    deseo: function (b) { play([0, 2, 3], 0.055, 0.3, 0.03, b); dust(4, 0.03, 0.14); },
+    polvo: function (b) { play([3], 0, 0.14, 0.02, b); dust(7, 0.05, 0.01); },
+    varita: function (b) { play([0, 1, 2, 3, 4, 5], 0.022, 0.14, 0.022, b); play([5], 0.0, 0.1, 0.01, b); dust(5, 0.028, 0.12); },
+  };
+
+  /* elige una figura y un tono al azar, sin repetir la anterior */
+  var last = '';
+  function magic(names) {
+    var options = names.filter(function (n) { return n !== last; });
+    last = options[Math.floor(Math.random() * options.length)];
+    FIGURES[last](Math.floor(Math.random() * 4));
   }
-  function playNav() {
-    blip(640, 0.06, 0.07, 'triangle');
-    setTimeout(function () {
-      blip(860, 0.07, 0.05, 'triangle');
-    }, 45);
-  }
-  function playToggle() {
-    blip(600, 0.07, 0.08, 'sine', 900);
-    setTimeout(function () {
-      blip(1100, 0.08, 0.06, 'sine');
-    }, 60);
-  }
+
+  function playPop() { magic(['gota', 'campanita', 'polvo', 'aleteo']); }
+  function playSoft() { magic(['gota', 'campanita', 'polvo']); }
+  function playCopy() { magic(['cascada', 'deseo', 'varita']); }
+  function playNav() { magic(['cascada', 'lluvia', 'salto', 'deseo']); }
+  function playToggle() { magic(['varita', 'deseo', 'salto']); }
+  function playCheck() { magic(['gota', 'salto', 'campanita']); }
+  function playLike() { magic(['aleteo', 'deseo', 'varita']); }
+  function playCard() { magic(['lluvia', 'aleteo', 'campanita', 'cascada']); }
 
   window.nanniSound = {
     click: playPop,
@@ -155,13 +184,17 @@ document.addEventListener('DOMContentLoaded', () => {
       if (t.classList.contains('sound-toggle')) return;
       if (t.classList.contains('theme-btn')) playToggle();
       else if (t.closest('.nav')) playNav();
+      else if (t.matches('input[type="checkbox"]')) playCheck();
+      else if (t.classList.contains('rec-like-btn')) playLike();
+      else if (t.matches('.menu-card, .mini-card, .promo-card, .promo-card-short, .archive-win, .btn-card')) playCard();
+      else if (t.matches('a[href]')) playSoft();
       else if (t.classList.contains('quote-note')) playCopy();
       else playPop();
     },
     true,
   );
 
-  /* ========== DRAMATIC PAGE TRANSITION ========== */
+  /* ANIMACIÓN */
   document.addEventListener('click', (e) => {
     const link = e.target.closest('a[href]');
     if (
