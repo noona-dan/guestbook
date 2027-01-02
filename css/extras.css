@@ -1,7 +1,3 @@
-/* EXTRAS */
-
-/* BOTONES */
-
 .hdr-btn {
   order: 2;
   flex: 0 0 auto;
@@ -25,7 +21,6 @@
     transform 0.3s var(--ease-kawaii),
     box-shadow 0.2s ease;
 }
-
 .hdr-btn.sound-toggle {
   font-size: 16px;
 }
@@ -37,14 +32,12 @@
   outline: 3px solid var(--pink-dark);
   outline-offset: 2px;
 }
-
 [data-theme="night"] .hdr-btn {
   background: #181f56;
   border-color: var(--neon-cyan);
   color: var(--neon-cyan);
   box-shadow: 0 0 10px rgba(221, 219, 203, 0.3);
 }
-
 @media (max-width: 768px) {
   .hdr-btn {
     min-width: 42px;
@@ -52,7 +45,6 @@
     border-radius: 12px;
   }
 }
-
 @media (max-width: 360px) {
   .header {
     gap: 5px;
@@ -69,9 +61,6 @@
     width: 38px;
   }
 }
-
-/* SUBIR */
-
 .nanni-top {
   position: fixed;
   right: 14px;
@@ -100,13 +89,11 @@
     transform 0.25s var(--ease-kawaii),
     visibility 0.25s;
 }
-
 .nanni-top.show {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
 }
-
 .nanni-top:hover {
   background: var(--pink-light);
   transform: translateY(-3px);
@@ -114,14 +101,12 @@
 .nanni-top:active {
   transform: scale(0.94);
 }
-
 [data-theme="night"] .nanni-top {
   background: #181f56;
   color: var(--neon-cyan);
   border-color: var(--neon-cyan);
   box-shadow: 0 0 12px rgba(221, 219, 203, 0.3);
 }
-
 @media (max-width: 768px) {
   .nanni-top {
     right: 10px;
@@ -131,9 +116,6 @@
     font-size: 24px;
   }
 }
-
-/* CURSOR */
-
 @media (hover: hover) and (pointer: fine) {
   html.fx-cursor {
     cursor:
@@ -154,7 +136,6 @@
       auto;
   }
 }
-
 .nanni-spark {
   position: fixed;
   z-index: 99999;
@@ -165,7 +146,6 @@
   transform: translate(-50%, -50%);
   animation: nanniSpark 0.9s ease-out forwards;
 }
-
 @keyframes nanniSpark {
   0% {
     opacity: 0;
@@ -180,7 +160,6 @@
       scale(1.1) rotate(80deg);
   }
 }
-
 @media (prefers-reduced-motion: reduce) {
   .nanni-spark {
     display: none;
@@ -189,9 +168,6 @@
     transition: none;
   }
 }
-
-/* CELULAR */
-
 @media (max-width: 480px) {
   .tag-num,
   .tag-hint,
@@ -217,7 +193,6 @@
   .archive-card .tag {
     font-size: 10px !important;
   }
-
   .btn-copy,
   .card-btn,
   .toggle-tracks-btn,
@@ -225,19 +200,16 @@
     font-size: 11px !important;
     min-height: 36px;
   }
-
   .update-row time,
   .novedades-body time,
   .label {
     font-size: 10px !important;
   }
 }
-
 [data-theme="night"] .pf-badge.free {
   color: #0a0e33;
   background: var(--pink-dark);
 }
-
 body.has-float-btns .nanni-top {
   bottom: 150px;
 }
@@ -246,9 +218,6 @@ body.has-float-btns .nanni-top {
     bottom: 230px;
   }
 }
-
-/* TEMAS */
-
 .theme-switch {
   order: 2;
   flex: 0 0 auto;
@@ -261,7 +230,6 @@ body.has-float-btns .nanni-top {
   border-radius: 999px;
   box-shadow: 2px 2px 0 var(--pink-soft);
 }
-
 .theme-btn {
   display: grid;
   place-items: center;
@@ -281,7 +249,6 @@ body.has-float-btns .nanni-top {
     opacity 0.2s ease,
     background 0.2s ease;
 }
-
 .theme-btn:hover {
   opacity: 1;
   transform: scale(1.15);
@@ -295,7 +262,6 @@ body.has-float-btns .nanni-top {
   outline: 3px solid var(--pink-dark);
   outline-offset: 1px;
 }
-
 [data-theme="night"] .theme-switch {
   background: #181f56;
   border-color: var(--neon-cyan);
@@ -305,7 +271,6 @@ body.has-float-btns .nanni-top {
   background: #37408c;
   border-color: var(--neon-cyan);
 }
-
 @media (max-width: 768px) {
   .theme-switch {
     border-radius: 14px;
@@ -316,7 +281,6 @@ body.has-float-btns .nanni-top {
     border-radius: 9px;
   }
 }
-
 @media (max-width: 360px) {
   .theme-btn {
     width: 22px;
@@ -324,7 +288,6 @@ body.has-float-btns .nanni-top {
     font-size: 11px;
   }
 }
-
 .header .ic {
   width: 20px;
   height: 20px;
@@ -348,8 +311,6 @@ body.has-float-btns .nanni-top {
   background: color-mix(in srgb, var(--pink-light) 55%, transparent);
   border: 1px solid color-mix(in srgb, var(--pink-main) 35%, transparent);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 6px 18px color-mix(in srgb, var(--pink-dark) 18%, transparent);
-  -webkit-backdrop-filter: blur(12px) saturate(160%);
-  backdrop-filter: blur(12px) saturate(160%);
 }
 #site-header .hdr-tools .theme-switch {
   display: flex;
@@ -683,7 +644,7 @@ html[data-theme="night"] #site-header .phone:hover span {
 .irregular-gif-btn .cluster-gif {
   border: 4px solid var(--yellow-accent);
   outline: 3px solid var(--pink-deep);
-  animation: shrineGlow 2.2s ease-in-out infinite;
+  animation: shrineGlow 2.2s ease-in-out 2;
 }
 .irregular-gif-btn .cluster-text {
   border-color: var(--yellow-accent);
@@ -701,16 +662,10 @@ html[data-theme="night"] #site-header .phone:hover span {
     box-shadow: 0 0 0 3px var(--pink-deep), 5px 6px 0 3px var(--pink-dark), 0 0 24px 8px rgba(255, 224, 130, 0.9);
   }
 }
-
-/* === MISMO ESTILO QUE EL NAVBAR === */
-
-/* Marco principal: sin borde doble ni sombras escalonadas */
 html body .page {
   border: 1px solid color-mix(in srgb, var(--pink-main) 35%, transparent);
   box-shadow: 0 10px 30px color-mix(in srgb, var(--pink-dark) 22%, transparent);
 }
-
-/* Cajas: fondo rosa suave y borde fino */
 html body :is(.chat-box, .gacha-container, .novedades-window, .specialty,
   .intro-text, .news-item, .win, .archive-win, .product-card, .rank-block) {
   background: color-mix(in srgb, var(--pink-light) 55%, var(--white));
@@ -718,44 +673,30 @@ html body :is(.chat-box, .gacha-container, .novedades-window, .specialty,
   border-radius: 22px;
   box-shadow: 0 6px 18px color-mix(in srgb, var(--pink-dark) 14%, transparent);
 }
-
-/* Imágenes principales */
 html body :is(.hero-image, .hero, .page-hero) {
   border: 1px solid color-mix(in srgb, var(--pink-main) 35%, transparent);
   box-shadow: 0 8px 22px color-mix(in srgb, var(--pink-dark) 20%, transparent);
 }
-
-/* Barras y botones en forma de píldora, como el menú activo */
 html body :is(.marquee-container, .novedades-titlebar, .btn, .btns, .btn-horario) {
   border: 0;
   box-shadow: 0 3px 8px color-mix(in srgb, var(--pink-dark) 22%, transparent);
 }
-
 html body :is(.btn, .btns, .btn-horario) {
   border-radius: 999px;
 }
-
-/* === FONDO CON IMAGEN === */
 html body { --fondo: url("../img/fondo-dia.jpg"); }
 html[data-theme="night"] body { --fondo: url("../img/fondo-noche.jpg"); }
 html[data-theme="matcha"] body { --fondo: url("../img/fondo-matcha.jpg"); }
-
 html body,
 html[data-theme] body,
 html[data-theme="night"] body[data-page] {
   background: var(--fondo) top left / 260px repeat fixed !important;
 }
-
-/* === MÁS DELICADO: SIN FRANJAS NI BORDES APILADOS === */
-
-/* Franjas tipo caramelo de las portadas */
 html body:not(#_) :is(.guest-hero, .requests-hero, .tutorials-hero, .map-hero,
   .shrine-intro, .wall-header, .archive-banner, .quotes-hero, .rank-hero,
   .now-hero, .pf-hero, .diario-header)::after {
   display: none !important;
 }
-
-/* Un solo borde fino y una sombra suave */
 html body:not(#_) :is(.page, .guest-hero, .requests-hero, .tutorials-hero, .map-hero,
   .shrine-intro, .shrine-container, .wall-header, .album-wall-section,
   .archive-banner, .quotes-hero, .rank-hero, .now-hero, .pf-hero, .page-hero,
@@ -767,27 +708,18 @@ html body:not(#_) :is(.page, .guest-hero, .requests-hero, .tutorials-hero, .map-
   outline: 0 !important;
   box-shadow: 0 8px 24px color-mix(in srgb, var(--pink-dark) 12%, transparent) !important;
 }
-
-/* Títulos con sombra más ligera */
 html body:not(#_) :is(h1, h2, .rec-title, .todo-title, .wall-title, .shrine-title) {
   text-shadow: 1px 1px 0 var(--pink-soft);
 }
-
-/* La portada con foto conserva su texto legible */
 html body:not(#_) :is(.page-hero, .hero) h1 {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
 }
-
-/* === CRISTAL LÍQUIDO (en lugar de bordes) === */
-
 html body:not(#_) .page {
   background: color-mix(in srgb, var(--white) 72%, transparent) !important;
   border: 0 !important;
   outline: 0 !important;
   box-shadow: inset 0 1px 2px #fff6, inset 0 0 28px #ffffff40, 0 18px 40px #0003 !important;
 }
-
-/* Cajas de cristal */
 html body:not(#_) :is(.about-archive-container, .album-note, .album-wall-section, .archive-card, .archive-win, .article-container, .bar-container, .basics-menu, .bio-block, .bio-block-icon, .btn-card, .card, .card-btn, .card-go-btn, .card-modal, .catalog, .cbox-modal-header, .cbox-wrapper, .chart-card, .chat-box, .code-block, .comment-card, .demo-box, .demo-card, .detail-card, .detail-panel, .diario-header, .diario-page, .dni-photo-wrapper, .fav-card, .fav-item, .filter-container, .floating-menu, .fortune-card, .gacha-container, .gratitude-box, .guest-card, .guest-form-wrapper, .guest-hero, .guest-reply-header, .handwritten-note, .hero, .hero-counter, .hero-diary, .hero-image, .hero-now, .hero-quotes, .hero-rank, .hq-panel, .info-card, .input-container, .lightbox-box, .lost-win, .map-hero, .marquee-container, .menu-btn, .menu-card, .menu-cover, .menu-cover-wrapper, .menu-section, .mini-card, .mini-section, .news-item, .notebook-board, .notebook-page, .novedades-titlebar, .novedades-window, .now-card, .now-hero, .now-section-title, .ns-box, .ns-item, .page-hero, .pendientes-table, .pf-card, .pf-dialog, .pf-hero, .photo-card, .pin-note, .pl-card, .player-screen, .polaroid, .polaroid-frame, .polaroid-photo, .popup-card, .product-card, .promo-card, .promo-card-short, .quote-board, .quotes-hero, .rank-block, .rank-hero, .rank-item, .rec-box, .rec-lang-note, .rec-note, .rec-section, .requests-hero, .rest-item, .retro-player, .retro-player-mini, .schedule-window, .short-polaroid, .shrine-container, .shrine-intro, .social-card, .specialty, .sr-box, .sr-item, .stat-card, .stop-card, .table-wrapper, .tag-box, .tag-card, .tarot-card, .terminal-container, .terminal-header, .tool-card, .track-item, .tut-card, .tut-section, .tutorials-hero, .wall-header, .washi-tape-header, .win, .win-bar, .win-header, .workspace-card, .workspace-header) {
   background-color: color-mix(in srgb, var(--white) 45%, transparent) !important;
   background-image: linear-gradient(135deg, #ffffff66, transparent 45%,
@@ -795,72 +727,53 @@ html body:not(#_) :is(.about-archive-container, .album-note, .album-wall-section
   border-color: transparent !important;
   outline: 0 !important;
   border-radius: 26px !important;
-  -webkit-backdrop-filter: blur(14px) saturate(150%);
-  backdrop-filter: blur(14px) saturate(150%);
   box-shadow: inset 1px 1px 1px #ffffffb3, inset -1px -1px 2px #ffffff59,
     inset 0 0 18px #ffffff40,
     0 10px 24px color-mix(in srgb, var(--pink-dark) 20%, transparent) !important;
 }
-
-/* Botones como gotas */
 html body:not(#_) :is(.alpha-btn, .archive-filters, .back-btn, .basics-chip, .btn, .btn-action, .btn-back, .btn-back-top, .btn-basics, .btn-copy, .btn-download, .btn-export, .btn-filter, .btn-horario, .btn-opina-modal, .btn-request, .btn-slot, .btn-small, .btn-special, .btn-theme, .btn-tile, .btn-todo-vertical, .btns, .chip, .chrome-btn, .close-btn, .cloud-tag, .demo-btn, .element-tag, .ext-chip, .filter-bar, .filter-btn, .filter-count, .filter-group, .filters, .g-tag, .hashtag-pill, .hdr-btn, .irregular-gif-btn, .lost-buttons, .map-chip, .map-chip-new, .map-filters, .mini-tag, .more-btn, .my-button-frame, .now-chips, .pf-btn, .pf-chip, .pf-filters, .pf-preview-tag, .pf-tabs, .pf-tags, .photo-id-tag, .pl-chip, .progress-btn, .rec-lang-btn, .rec-like-btn, .rk-chip, .sc-tag, .sr-filters, .stat-chip, .tab-btn, .tag, .tag-hint, .tag-info, .tag-num, .theme-btn, .toggle-tracks-btn, .view-btn, .vinyl-float-btn) {
   border-color: transparent !important;
   border-radius: 999px !important;
   box-shadow: inset 0 2px 3px #ffffffb3, inset 0 -3px 6px #0000001f,
     0 6px 14px color-mix(in srgb, var(--pink-dark) 25%, transparent) !important;
 }
-
-/* Campos hundidos */
 html body:not(#_) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), textarea, select) {
   border-color: transparent !important;
   border-radius: 18px;
   box-shadow: inset 3px 3px 8px #00000021, inset -3px -3px 8px #ffffffb3 !important;
 }
-
 html body:not(#_) hr {
   border: 0;
   height: 4px;
   border-radius: 4px;
   box-shadow: inset 1px 1px 3px #0002, inset -1px -1px 2px #fff9;
 }
-
-/* === SIN LÍNEAS === */
 html body:not(#_) *:not(input[type="checkbox"]):not(input[type="radio"]):not([class*="spin"]):not([class*="loader"]) {
   border-color: transparent !important;
 }
-
 html body:not(#_) hr {
   box-shadow: none;
 }
-
-/* === CONTRASTE === */
 html body:not(#_) :is(.novedades-titlebar, .marquee-container, .win-bar, .win-header,
   .terminal-header, .workspace-header, .cbox-modal-header, .washi-tape-header,
   .btn-card, .card-btn, .card-go-btn, .menu-btn) {
   background-color: var(--pink-dark) !important;
   background-image: linear-gradient(180deg, #ffffff33, transparent 55%) !important;
 }
-
 html body:not(#_) :is(.novedades-titlebar, .marquee-container) {
   color: var(--white);
   text-shadow: 0 1px 3px #0006;
 }
-
-/* Cajas más opacas para leer mejor sobre el encaje */
 html body:not(#_) :is(.chat-box, .gacha-container, .novedades-window, .specialty,
   .news-item, .win, .archive-win, .product-card, .rank-block, .now-card,
   .social-card, .detail-card, .pl-card, .comment-card, .info-card) {
   background-color: color-mix(in srgb, var(--white) 85%, transparent) !important;
 }
-/* Muestras de color: conservan su color real y se distinguen del fondo */
 html body:not(#_) .about-archive-container .swatch-box {
   border: 2px solid color-mix(in srgb, var(--pink-dark) 55%, transparent) !important;
 }
-
-/* === BASE SÓLIDA + CRISTAL MÁS NOTORIO === */
 html body:not(#_) .page {
   background-color: color-mix(in srgb, var(--pink-light) 60%, var(--white)) !important;
-  /* manchas de color: es lo que el cristal difumina */
   background-image:
     radial-gradient(ellipse 42% 16% at 12% 17%, color-mix(in srgb, var(--pink-main) 48%, transparent), transparent 100%),
     radial-gradient(ellipse 38% 18% at 90% 39%, color-mix(in srgb, var(--yellow-accent) 45%, transparent), transparent 100%),
@@ -869,42 +782,31 @@ html body:not(#_) .page {
   background-size: 100% 900px !important;
   background-repeat: repeat-y !important;
 }
-
 html body:not(#_) :is(.about-archive-container, .intro-text, .album-note, .album-wall-section, .archive-card, .archive-win, .article-container, .bar-container, .basics-menu, .bio-block, .bio-block-icon, .btn-card, .card, .card-btn, .card-go-btn, .card-modal, .catalog, .cbox-modal-header, .cbox-wrapper, .chart-card, .chat-box, .code-block, .comment-card, .demo-box, .demo-card, .detail-card, .detail-panel, .diario-header, .diario-page, .dni-photo-wrapper, .fav-card, .fav-item, .filter-container, .floating-menu, .fortune-card, .gacha-container, .gratitude-box, .guest-card, .guest-form-wrapper, .guest-hero, .guest-reply-header, .handwritten-note, .hero, .hero-counter, .hero-diary, .hero-image, .hero-now, .hero-quotes, .hero-rank, .hq-panel, .info-card, .input-container, .lightbox-box, .lost-win, .map-hero, .marquee-container, .menu-btn, .menu-card, .menu-cover, .menu-cover-wrapper, .menu-section, .mini-card, .mini-section, .news-item, .notebook-board, .notebook-page, .novedades-titlebar, .novedades-window, .now-card, .now-hero, .now-section-title, .ns-box, .ns-item, .page-hero, .pendientes-table, .pf-card, .pf-dialog, .pf-hero, .photo-card, .pin-note, .pl-card, .player-screen, .polaroid, .polaroid-frame, .polaroid-photo, .popup-card, .product-card, .promo-card, .promo-card-short, .quote-board, .quotes-hero, .rank-block, .rank-hero, .rank-item, .rec-box, .rec-lang-note, .rec-note, .rec-section, .requests-hero, .rest-item, .retro-player, .retro-player-mini, .schedule-window, .short-polaroid, .shrine-container, .shrine-intro, .social-card, .specialty, .sr-box, .sr-item, .stat-card, .stop-card, .table-wrapper, .tag-box, .tag-card, .tarot-card, .terminal-container, .terminal-header, .tool-card, .track-item, .tut-card, .tut-section, .tutorials-hero, .wall-header, .washi-tape-header, .win, .win-bar, .win-header, .workspace-card, .workspace-header) {
   background-color: color-mix(in srgb, var(--white) 38%, transparent) !important;
   background-image: linear-gradient(135deg,
     color-mix(in srgb, var(--white) 75%, transparent),
     transparent 42%, transparent 70%,
     color-mix(in srgb, var(--white) 35%, transparent)) !important;
-  -webkit-backdrop-filter: blur(16px) saturate(180%);
-  backdrop-filter: blur(16px) saturate(180%);
-  /* filo brillante y sombra para que la placa flote */
   box-shadow:
     inset 0 0 0 1.5px color-mix(in srgb, var(--white) 90%, transparent),
     inset 2px 3px 8px color-mix(in srgb, var(--white) 70%, transparent),
     inset -2px -3px 10px color-mix(in srgb, var(--pink-main) 22%, transparent),
     0 14px 30px color-mix(in srgb, var(--pink-dark) 28%, transparent) !important;
 }
-
-/* === barras y botones de color === */
 html body:not(#_) :is(.novedades-titlebar, .marquee-container, .win-bar, .win-header,
   .terminal-header, .workspace-header, .cbox-modal-header, .washi-tape-header,
   .btn-card, .card-btn, .card-go-btn, .menu-btn) {
   background-color: var(--pink-dark) !important;
   background-image: linear-gradient(180deg, #ffffff33, transparent 55%) !important;
 }
-
 html body:not(#_) :is(.novedades-titlebar, .marquee-container) {
   color: var(--white);
   text-shadow: 0 1px 3px #0006;
 }
-
-
 html body:not(#_) .about-archive-container .swatch-box {
   border: 2px solid color-mix(in srgb, var(--pink-dark) 55%, transparent) !important;
 }
-
-/* === NAVBAR CON ONDA (solo texto) === */
 @property --nx { syntax: '<length>'; inherits: true; initial-value: -300px; }
 @media (min-width: 1101px) {
   html body:not(#_) #site-header .nav {
@@ -918,7 +820,6 @@ html body:not(#_) .about-archive-container .swatch-box {
     background: none !important;
     transition: --nx 0.6s cubic-bezier(0.34, 1.3, 0.64, 1);
   }
-  /* la barra va en una capa aparte para recortar la onda sin cortar los submenús */
   html body:not(#_) #site-header .nav::before {
     content: "";
     position: absolute;
@@ -935,7 +836,6 @@ html body:not(#_) .about-archive-container .swatch-box {
       linear-gradient(#000 0 0) left calc(var(--nx) + 69.5px) top 0 / 3000px 100% no-repeat;
   }
   html body:not(#_) #site-header .nav .nav-bump { display: none !important; }
-  /* puntito que señala, dentro de la onda */
   html body:not(#_) #site-header .nav::after {
     content: "";
     position: absolute;
@@ -955,8 +855,6 @@ html body:not(#_) .about-archive-container .swatch-box {
     transform: translateY(5px);
   }
 }
-
-/* === PESTAÑAS DE SORTEO, FILTROS Y BOTÓN DE PENDIENTES === */
 @media (min-width: 761px) {
   html body:not(#_) .floating-menu {
     right: 8px !important;
@@ -964,8 +862,6 @@ html body:not(#_) .about-archive-container .swatch-box {
     align-items: flex-end;
     background: none !important;
     box-shadow: none !important;
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
   }
   html body:not(#_) .floating-menu .menu-btn {
     width: 92px;
@@ -983,7 +879,6 @@ html body:not(#_) .about-archive-container .swatch-box {
     padding: 7px 8px;
   }
 }
-/* filtros con aire: buscador arriba, categorías y opciones en sus filas */
 html body:not(#_) .archive-controls {
   justify-content: center;
   gap: 18px;
@@ -999,10 +894,7 @@ html body:not(#_) .archive-controls :is(.filters, .archive-filters) {
   padding: 0;
   background: none !important;
   box-shadow: none !important;
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
 }
-/* pendientes: píldora pequeña abajo a la izquierda */
 html body:not(#_) .btn-todo-vertical {
   top: auto !important;
   bottom: 62px !important;
@@ -1026,19 +918,13 @@ html body:not(#_) .btn-todo-vertical .todo-label {
 }
 html body:not(#_) .btn-todo-vertical .todo-count { display: none; }
 html body:not(#_) .btn-todo-vertical .todo-icon-bounce { font-size: 13px !important; }
-
-/* === NAVBAR ROSA DE CRISTAL === */
 @media (min-width: 1101px) {
   html body:not(#_) #site-header .nav::before {
     background: linear-gradient(180deg,
       color-mix(in srgb, var(--white) 35%, transparent), transparent 55%),
       color-mix(in srgb, var(--pink-main) 28%, var(--white)) !important;
-    -webkit-backdrop-filter: blur(14px) saturate(170%);
-    backdrop-filter: blur(14px) saturate(170%);
   }
 }
-
-/* === PENDIENTES LLAMATIVO === */
 html body:not(#_) .btn-todo-vertical {
   padding: 11px 18px !important;
   background: linear-gradient(180deg, color-mix(in srgb, var(--white) 40%, transparent), transparent 55%),
@@ -1046,33 +932,25 @@ html body:not(#_) .btn-todo-vertical {
   box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--white) 75%, transparent),
     0 0 0 4px color-mix(in srgb, var(--pink-main) 40%, transparent),
     0 8px 20px color-mix(in srgb, var(--pink-dark) 45%, transparent) !important;
-  animation: brilloPendientes 2.4s ease-in-out infinite;
+  animation: brilloPendientes 2.4s ease-in-out 2;
 }
 html body:not(#_) .btn-todo-vertical .todo-label { color: var(--white); font-size: 12px; font-weight: 700; }
 html body:not(#_) .btn-todo-vertical .todo-icon-bounce { font-size: 16px !important; }
 html body:not(#_) .btn-todo-vertical .todo-count { display: inline; color: var(--yellow-accent); background: none; border: 0; box-shadow: none; position: static; }
 @keyframes brilloPendientes { 50% { transform: translateY(-4px); filter: brightness(1.15); } }
 @media (prefers-reduced-motion: reduce) { html body:not(#_) .btn-todo-vertical { animation: none; } }
-
-/* === BOTONES DE SORTEO DE CRISTAL === */
 html body:not(#_) .floating-menu .menu-btn {
   background: linear-gradient(135deg, color-mix(in srgb, var(--white) 80%, transparent),
       color-mix(in srgb, var(--pink-main) 30%, transparent) 60%,
       color-mix(in srgb, var(--white) 55%, transparent)),
     color-mix(in srgb, var(--white) 45%, transparent) !important;
   color: var(--pink-deep) !important;
-  -webkit-backdrop-filter: blur(12px) saturate(180%);
-  backdrop-filter: blur(12px) saturate(180%);
   box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--white) 90%, transparent),
     inset -2px -3px 8px color-mix(in srgb, var(--pink-main) 35%, transparent),
     0 6px 14px color-mix(in srgb, var(--pink-deep) 35%, transparent) !important;
 }
-
-/* === CARTA DEL RESULTADO: SE SEPARA DEL FONDO === */
 html body:not(#_) .overlay {
   background: rgba(45, 5, 30, 0.68) !important;
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
 }
 html body:not(#_) .overlay .card-modal {
   background: linear-gradient(160deg, var(--white), color-mix(in srgb, var(--pink-soft) 55%, var(--white))) !important;
@@ -1081,8 +959,6 @@ html body:not(#_) .overlay .card-modal {
     0 24px 60px rgba(30, 0, 20, 0.55) !important;
 }
 html body:not(#_) .overlay .modal-intro-title { color: var(--pink-dark) !important; }
-
-/* === PENDIENTES MÁS SUAVE === */
 html body:not(#_) .btn-todo-vertical {
   padding: 10px 16px !important;
   background: linear-gradient(180deg, color-mix(in srgb, var(--white) 60%, transparent), transparent 60%),
@@ -1093,8 +969,6 @@ html body:not(#_) .btn-todo-vertical {
 }
 html body:not(#_) .btn-todo-vertical .todo-label { color: var(--pink-deep); }
 html body:not(#_) .btn-todo-vertical .todo-count { color: var(--pink-dark); }
-
-/* === AIRE EN LAS BARRAS DE FILTROS DE TODO EL SITIO === */
 html body:not(#_) .page :is(.filter-container, .filter-bar, .pf-filters, .map-filters, .category-tabs, .shrine-alphabet, .sr-filters) {
   display: flex;
   flex-wrap: wrap;
@@ -1113,7 +987,6 @@ html body:not(#_) .page :is(.pf-tabs, .filter-group, .rk-chips, .pl-chips, .now-
   flex-wrap: wrap;
   gap: 10px;
 }
-/* sin placa propia detrás de los botones cuando ya están dentro de una barra */
 html body:not(#_) .page .pf-tabs {
   background: none !important;
   box-shadow: none !important;
@@ -1136,11 +1009,29 @@ html body:not(#_) .page #toolbar .filter-group {
   column-gap: 14px;
   row-gap: 12px;
 }
-
-/* === CÓDIGO DE TUTORIALES LEGIBLE: cristal oscuro en rosa y matcha === */
 html:not([data-theme="night"]) body:not(#_) .page .code-block {
   background: linear-gradient(160deg, rgba(255, 255, 255, 0.12), transparent 40%), #4a1029 !important;
 }
 html[data-theme="matcha"] body:not(#_) .page .code-block {
   background: linear-gradient(160deg, rgba(255, 255, 255, 0.12), transparent 40%), #22331a !important;
+}
+html:root body:not(#_):not(#a):not(#b) *,
+html:root body:not(#_):not(#a):not(#b) *::before,
+html:root body:not(#_):not(#a):not(#b) *::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html:root body:not(#_):not(#a):not(#b) :is(.page, .news-item, .archive-card, .card-back, .menu-card, .tool-card, .tarot-card, .mini-card, .fav-card, .tut-card, .info-card, .chart-card, .bio-block, .btn-tile, .archive-win, .gacha-container, .chat-box, .novedades-window, .intro-text, .specialty, .hero, .hero-image, .hero-image img, .hdr-tools, .marquee-container, .win-header, .novedades-titlebar, .btn, .btns, .menu-btn, .filter-btn, .btn-filter) {
+  border-radius: 4px !important;
+}
+html:root body:not(#_):not(#a):not(#b) :is(.page, .news-item, .archive-card, .menu-card, .tool-card, .mini-card, .fav-card, .tut-card, .info-card, .chart-card, .archive-win, .gacha-container, .novedades-window) {
+  background-image: none !important;
+  border: 2px solid var(--pink-dark, #c2185b) !important;
+  box-shadow: 4px 4px 0 var(--pink-soft, #f8bbd0) !important;
+}
+html:root body:not(#_):not(#a):not(#b) :is(.marquee-container, .win-header, .novedades-titlebar, .btn, .menu-btn) {
+  background-image: none !important;
+}
+html:root body:not(#_):not(#a):not(#b) .hero h1 {
+  text-shadow: 3px 3px 0 var(--pink-dark, #c2185b) !important;
 }

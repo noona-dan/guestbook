@@ -1,5 +1,3 @@
-/* ========== CONTRASTE · texto vs fondo (día y noche) ========== */
-
 :root {
   --on-accent: #ffffff;
   --ink: #4a1525;
@@ -10,9 +8,6 @@
   --night-ink: #f0e6f2;
   --night-ink-soft: #cfc4e2;
 }
-
-/* ========== DÍA ========== */
-
 .tag.romance {
   color: #8a2c58;
 }
@@ -49,7 +44,6 @@
 .tag.oscuro {
   color: #ffd9e6;
 }
-
 .filter-count,
 .code-prefix,
 .mini-tag,
@@ -62,7 +56,6 @@
   color: var(--pink-deep);
   opacity: 1;
 }
-
 .footer-barcode {
   color: var(--pink-deep);
   opacity: 0.85;
@@ -71,7 +64,6 @@
   color: var(--pink-deep);
   opacity: 0.7;
 }
-
 .basics-group-label,
 .basics-num,
 .price,
@@ -80,7 +72,6 @@
   color: #ffffff;
   opacity: 1;
 }
-
 .stars {
   color: #b45309;
   text-shadow: none;
@@ -89,12 +80,10 @@
 .archive-card .stars {
   color: var(--pink-deep);
 }
-
 .pixel-star,
 .d-bounce {
   color: var(--pink-dark);
 }
-
 .card-btn.spotify {
   background: #14833b;
   color: #ffffff !important;
@@ -103,7 +92,6 @@
   background: #c40000;
   color: #ffffff !important;
 }
-
 .btn-download {
   background: #2e7d32;
   color: #ffffff;
@@ -113,9 +101,6 @@
   color: #ffffff;
   opacity: 1;
 }
-
-/* ========== NOCHE · reglas generales ========== */
-
 [data-theme="night"]
   :is(
     .badge-goodreads,
@@ -156,7 +141,6 @@
   text-shadow: none;
   opacity: 1;
 }
-
 [data-theme="night"] .tagline,
 [data-theme="night"] .badge,
 [data-theme="night"] .counter-icon,
@@ -165,12 +149,10 @@
 [data-theme="night"] .stat-icon {
   color: #ecead5 !important;
 }
-
 [data-theme="night"] .win-title,
 [data-theme="night"] .win-count {
   color: var(--on-accent) !important;
 }
-
 [data-theme="night"] .catalog h2,
 [data-theme="night"] .rec-title,
 [data-theme="night"] .product-card h3 {
@@ -180,7 +162,6 @@
   color: var(--on-accent);
   text-shadow: none;
 }
-
 [data-theme="night"] .footer-barcode {
   color: #9699cb;
   opacity: 1;
@@ -198,7 +179,6 @@
 [data-theme="night"] .share-label {
   color: #afb3e5;
 }
-
 [data-theme="night"] .tag {
   border-color: rgba(243, 241, 218, 0.25);
 }
@@ -255,7 +235,6 @@
 [data-theme="night"] .tag.fantasia {
   opacity: 1;
 }
-
 [data-theme="night"] .stars {
   color: #d9d8c9;
   text-shadow: none;
@@ -270,7 +249,6 @@
 [data-theme="night"] .d-bounce {
   color: #b7bad4;
 }
-
 [data-theme="night"] time {
   color: #dbdaca;
 }
@@ -283,8 +261,6 @@
 [data-theme="night"] .chart-location {
   color: #c1c1bd;
 }
-
-/* ========== NOCHE · superficies pastel que se vuelven oscuras ========== */
 [data-theme="night"] .chart-dob,
 [data-theme="night"] .chart-card,
 [data-theme="night"] .chart-extra {
@@ -352,7 +328,6 @@
 [data-theme="night"] .chart-placement {
   background: transparent;
 }
-
 [data-theme="night"] .page [class*="bar"] > span,
 [data-theme="night"] .page [class*="skill"] span {
   text-shadow: none;
@@ -529,13 +504,10 @@
 [data-theme="night"] .menu-btn {
   color: #b7bad4;
 }
-
 [data-theme="night"] .rec-title {
   color: #b7bad4;
   background: transparent;
 }
-
-/* ========== NOCHE · casos por página (body[data-page="..."]) ========== */
 [data-theme="night"]
   :is(
     [data-page="blogs"],
@@ -561,14 +533,12 @@
   text-shadow: none;
   opacity: 1;
 }
-
 [data-theme="night"] span.stamp-name,
 [data-theme="night"] span.ext-chip {
   background: #101541 !important;
   color: #dfdecd !important;
   border: 1px solid #ccccc1;
 }
-
 [data-theme="night"] [data-page="redes"] h4 {
   color: #363f8a;
 }
@@ -585,7 +555,6 @@
 [data-theme="night"] time {
   color: #dbdaca;
 }
-
 [data-theme="night"] [data-page="galeria"] .filter-count {
   color: #ecead5 !important;
 }
@@ -593,7 +562,6 @@
 [data-theme="night"] [data-page="aboutme"] .bt span {
   color: var(--on-accent) !important;
 }
-
 [data-theme="day"] .demo-btn,
 [data-theme="day"] .now-hero h3,
 :root:not([data-theme="night"]) .demo-btn {
@@ -661,7 +629,6 @@
 :root:not([data-theme="night"]) .basics-group-label {
   background-color: var(--pink-dark);
 }
-
 [data-theme="night"] .product-card h3 {
   background: linear-gradient(transparent 62%, rgba(204, 204, 193, 0.3) 62%);
 }
@@ -676,7 +643,6 @@
 .hero-quotes h1 {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
 }
-
 .page-hero .rank-note-top {
   color: #ffe0ec;
   opacity: 1;
@@ -689,8 +655,6 @@
   color: #f3f1da;
   text-shadow: 0 1px 2px rgba(10, 14, 51, 0.65);
 }
-
-/* ========== NOCHE · elementos que en el día son amarillos ========== */
 :root[data-theme="night"] {
   --gold-bg: #1e2665;
   --gold-bg-2: #2a3277;
