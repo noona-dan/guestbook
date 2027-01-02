@@ -1,44 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
-  /* CARGA */
-  (function () {
-    if (document.querySelector('.nanni-loader')) return;
-    var loader = document.createElement('div');
-    loader.className = 'nanni-loader';
-    loader.setAttribute('aria-hidden', 'true');
-    loader.innerHTML =
-      '<div class="nanni-loader-inner">' +
-      '<span class="nanni-loader-star"></span>' +
-      '<div class="nanni-loader-text">loading archive</div>' +
-      '<div class="nanni-loader-sub">nanni-archive</div>' +
-      '<div class="nanni-loader-bar">' +
-      '<span></span>' +
-      '</div>' +
-      '</div>';
-    document.body.appendChild(loader);
-
-    function hideLoader() {
-      loader.classList.add('is-done');
-      setTimeout(function () {
-        if (loader.parentNode) loader.parentNode.removeChild(loader);
-      }, 520);
-    }
-
-    if (document.readyState === 'complete') {
-      setTimeout(hideLoader, 420);
-    } else {
-      window.addEventListener('load', function () {
-        setTimeout(hideLoader, 320);
-      });
-      setTimeout(hideLoader, 2000);
-    }
-  })();
-
-  /* SONIDOS */
   var soundEnabled = true;
   try {
     if (localStorage.getItem('nanni-sound') === 'off') soundEnabled = false;
   } catch (e) {}
-
   var audioCtx = null;
   function ensureAudio() {
     if (!audioCtx) {
@@ -51,15 +15,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     return audioCtx;
   }
-
-  /* Sonidos de hada: campanitas de cristal, polvo brillante y un halo suave */
   var VOLUME = 0.8;
   var bus = null;
   function getBus(ctx) {
     if (!bus) {
       bus = ctx.createGain();
       bus.gain.value = VOLUME;
-      /* halo: reverberación corta generada en el navegador */
       var len = Math.floor(ctx.sampleRate * 0.7);
       var impulse = ctx.createBuffer(2, len, ctx.sampleRate);
       for (var c = 0; c < 2; c++) {
@@ -83,13 +44,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     return bus;
   }
-
   function chime(freq, at, dur, vol) {
     if (!soundEnabled) return;
     var ctx = ensureAudio();
     if (!ctx) return;
     var t = ctx.currentTime + (at || 0);
-    /* nota, gemela desafinada (titileo) y destello agudo */
     [[1, 1, 1], [1.003, 0.7, 1], [2, 0.18, 0.6]].forEach(function (h) {
       var osc = ctx.createOscillator();
       var gain = ctx.createGain();
@@ -105,25 +64,17 @@ document.addEventListener('DOMContentLoaded', () => {
       osc.stop(end + 0.02);
     });
   }
-
-  /* Escala pentatónica aguda */
   var NOTES = [2093, 2349.32, 2637.02, 3135.96, 3520, 4186.01, 4698.63, 5274.04, 6271.93];
-
-  /* motitas de brillo */
   function dust(n, vol, from) {
     for (var i = 0; i < n; i++) {
       chime(5200 + Math.random() * 2800, (from || 0.04) + Math.random() * 0.16, 0.07, vol * 0.3);
     }
   }
-
-  /* toca posiciones de la escala: paso entre notas, duración, volumen */
   function play(steps, gap, dur, vol, base) {
     steps.forEach(function (s, i) {
       chime(NOTES[(base || 0) + s], i * gap, dur, vol);
     });
   }
-
-  /* cada figura es un gesto distinto de la misma varita */
   var FIGURES = {
     gota: function (b) { play([0, 3], 0.05, 0.22, 0.034, b); dust(1, 0.034); },
     campanita: function (b) { play([2], 0, 0.34, 0.04, b); play([4], 0, 0.2, 0.016, b); dust(2, 0.03, 0.09); },
@@ -135,15 +86,12 @@ document.addEventListener('DOMContentLoaded', () => {
     polvo: function (b) { play([3], 0, 0.14, 0.02, b); dust(7, 0.05, 0.01); },
     varita: function (b) { play([0, 1, 2, 3, 4, 5], 0.022, 0.14, 0.022, b); play([5], 0.0, 0.1, 0.01, b); dust(5, 0.028, 0.12); },
   };
-
-  /* elige una figura y un tono al azar, sin repetir la anterior */
   var last = '';
   function magic(names) {
     var options = names.filter(function (n) { return n !== last; });
     last = options[Math.floor(Math.random() * options.length)];
     FIGURES[last](Math.floor(Math.random() * 4));
   }
-
   function playPop() { magic(['gota', 'campanita', 'polvo', 'aleteo']); }
   function playSoft() { magic(['gota', 'campanita', 'polvo']); }
   function playCopy() { magic(['cascada', 'deseo', 'varita']); }
@@ -152,7 +100,6 @@ document.addEventListener('DOMContentLoaded', () => {
   function playCheck() { magic(['gota', 'salto', 'campanita']); }
   function playLike() { magic(['aleteo', 'deseo', 'varita']); }
   function playCard() { magic(['lluvia', 'aleteo', 'campanita', 'cascada']); }
-
   window.nanniSound = {
     click: playPop,
     soft: playSoft,
@@ -170,7 +117,6 @@ document.addEventListener('DOMContentLoaded', () => {
       return soundEnabled;
     },
   };
-
   document.addEventListener(
     'click',
     function (e) {
@@ -193,8 +139,6 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     true,
   );
-
-  /* ANIMACIÓN */
   document.addEventListener('click', (e) => {
     const link = e.target.closest('a[href]');
     if (
@@ -206,7 +150,6 @@ document.addEventListener('DOMContentLoaded', () => {
       e.button !== 0
     )
       return;
-
     const href = link.getAttribute('href');
     if (
       !href ||
@@ -217,11 +160,9 @@ document.addEventListener('DOMContentLoaded', () => {
       link.hasAttribute('download')
     )
       return;
-
     if (link.classList.contains('archive-card')) {
       if (!e.target.closest('.card-go-btn')) return;
     }
-
     e.preventDefault();
     playSoft();
     document.body.classList.add('page-is-exiting');
@@ -232,7 +173,6 @@ document.addEventListener('DOMContentLoaded', () => {
       document.body.classList.remove('page-is-exiting');
     }, 3000);
   });
-
   document.body.addEventListener('animationend', (e) => {
     if (e.target === document.body && e.animationName === 'pagePopIn') {
       document.body.style.animation = 'none';
@@ -240,7 +180,6 @@ document.addEventListener('DOMContentLoaded', () => {
       document.body.style.filter = 'none';
     }
   });
-
   setTimeout(function () {
     if (document.body.style.animation !== 'none') {
       document.body.style.animation = 'none';
